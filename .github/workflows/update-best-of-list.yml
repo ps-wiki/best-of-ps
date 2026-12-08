@@ -75,7 +75,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import os
-          import stat
+          import tempfile
           from pathlib import Path
 
           version_date = os.environ["VERSION"].split("-", 1)[0].replace(".", "-")
@@ -98,9 +98,23 @@ jobs:
               text = path.read_text(encoding="utf-8")
               for old, new in replacements:
                   text = text.replace(old, new)
-              # best-of-update-action can create history files without a user-write bit.
-              path.chmod(path.stat().st_mode | stat.S_IWUSR)
-              path.write_text(text, encoding="utf-8")
+              # Replace files atomically because generated files may not be writable
+              # or chmod-able by the runner user.
+              replacement_path = None
+              try:
+                  with tempfile.NamedTemporaryFile(
+                      mode="w",
+                      encoding="utf-8",
+                      dir=path.parent,
+                      prefix=f".{path.name}.",
+                      delete=False,
+                  ) as replacement:
+                      replacement_path = Path(replacement.name)
+                      replacement.write(text)
+                  os.replace(replacement_path, path)
+              finally:
+                  if replacement_path is not None:
+                      replacement_path.unlink(missing_ok=True)
           PY
       - name: normalize generated project count
         run: python scripts/normalize_generated_project_count.py
