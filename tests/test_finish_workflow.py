@@ -69,6 +69,7 @@ class FinishWorkflowTests(unittest.TestCase):
         self.assertIn("project-popularity score", wording)
         self.assertIn('Path("latest-changes.md")', wording)
         self.assertIn('Path("history") / f"{version_date}_changes.md"', wording)
+        self.assertIn("stat.S_IWUSR", wording)
 
     def test_scheduled_finalization_discovers_current_update(self):
         schedule = WORKFLOW.index('cron: "17 21 * * 4"')
