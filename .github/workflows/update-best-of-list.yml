@@ -63,11 +63,18 @@ jobs:
             --output metadata/generated/citation_metrics.json
       - name: validate-collected-metrics
         run: python scripts/validate_collected_metrics.py
+      - name: verify Libraries.io metadata access
+        env:
+          LIBRARIES_KEY: ${{ secrets.LIBRARIES_KEY }}
+        run: python scripts/check_libraries_api.py
       - name: update-best-of-list
+        id: generator
         uses: best-of-lists/best-of-update-action@v0.8.5
         with:
           libraries_key: ${{ secrets.LIBRARIES_KEY }}
           github_key: ${{ secrets.PAT_TOKEN }}
+      - name: set generated history date
+        run: echo "HISTORY_DATE=$(date -u '+%Y-%m-%d')" >> "$GITHUB_ENV"
       - name: validate-applied-score-adjustments
         run: python scripts/validate_applied_scores.py
       - name: soften generated dead-project wording
@@ -153,3 +160,14 @@ jobs:
             --notes-file latest-changes.md
         env:
           GH_TOKEN: ${{ secrets.PAT_TOKEN }}
+      - name: retain generated files on validation failure
+        if: ${{ failure() && steps.generator.outcome == 'success' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: generated-update-diagnostics
+          path: |
+            README.md
+            latest-changes.md
+            history/${{ env.HISTORY_DATE }}_projects.csv
+            history/${{ env.HISTORY_DATE }}_changes.md
+          retention-days: 7
