@@ -49,11 +49,15 @@ class FinishWorkflowTests(unittest.TestCase):
         self.assertNotIn("runs-on: ubuntu-latest", UPDATE_WORKFLOW)
 
     def test_updater_normalizes_and_validates_before_publishing(self):
+        preflight = UPDATE_WORKFLOW.index("- name: verify Libraries.io metadata access")
+        generator = UPDATE_WORKFLOW.index("- name: update-best-of-list")
         normalization = UPDATE_WORKFLOW.index("- name: normalize generated project count")
         validation = UPDATE_WORKFLOW.index("- name: validate generated weekly update")
         publishing = UPDATE_WORKFLOW.index("- name: push-update")
         section = UPDATE_WORKFLOW[validation:publishing]
 
+        self.assertLess(preflight, generator)
+        self.assertIn("history/${{ env.HISTORY_DATE }}_projects.csv", UPDATE_WORKFLOW)
         self.assertLess(normalization, validation)
         self.assertLess(validation, publishing)
         self.assertIn("normalize_generated_project_count.py", UPDATE_WORKFLOW[normalization:validation])
