@@ -75,6 +75,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import os
+          import stat
           from pathlib import Path
 
           version_date = os.environ["VERSION"].split("-", 1)[0].replace(".", "-")
@@ -97,6 +98,8 @@ jobs:
               text = path.read_text(encoding="utf-8")
               for old, new in replacements:
                   text = text.replace(old, new)
+              # best-of-update-action can create history files without a user-write bit.
+              path.chmod(path.stat().st_mode | stat.S_IWUSR)
               path.write_text(text, encoding="utf-8")
           PY
       - name: normalize generated project count
