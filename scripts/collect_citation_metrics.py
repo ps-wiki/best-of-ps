@@ -7,6 +7,7 @@ import argparse
 import json
 import re
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -75,14 +76,23 @@ def project_paper_ids(project: dict[str, Any]) -> tuple[list[str], list[str]]:
 def fetch_openalex(doi: str, timeout: float) -> dict[str, Any] | None:
     work_id = f"https://doi.org/{normalize_doi(doi)}"
     url = f"{OPENALEX_WORKS}/{quote(work_id, safe=':/')}?mailto=best-of-ps@example.org"
-    try:
-        request = Request(url, headers={"User-Agent": USER_AGENT})
-        with urlopen(request, timeout=timeout) as response:
-            payload = response.read().decode("utf-8")
-    except HTTPError as exc:
-        if exc.code == 404:
-            return None
-        raise
+    request = Request(url, headers={"User-Agent": USER_AGENT})
+    for attempt in range(4):
+        try:
+            with urlopen(request, timeout=timeout) as response:
+                payload = response.read().decode("utf-8")
+            break
+        except HTTPError as exc:
+            if exc.code == 404:
+                return None
+            if exc.code != 429 or attempt == 3:
+                raise
+            retry_after = exc.headers.get("Retry-After")
+            try:
+                delay = max(1.0, float(retry_after)) if retry_after else 5.0 * (2**attempt)
+            except ValueError:
+                delay = 5.0 * (2**attempt)
+            time.sleep(min(delay, 60.0))
     data = json.loads(payload)
     if not isinstance(data, dict):
         raise ValueError(f"expected JSON object from {url}")

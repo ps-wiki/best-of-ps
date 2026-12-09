@@ -11,9 +11,14 @@ final projectrank = upstream projectrank
                     + round(Julia adjustment + citation adjustment)
 ```
 
-The upstream score is calculated by the pinned
+The base score is calculated by the pinned
 [`best-of-update-action`](https://github.com/best-of-lists/best-of-update-action)
-and its best-of generator. Its documented inputs are:
+and its best-of generator from directly collected metadata. The weekly
+workflow first enriches `projects.yaml` through
+[`scripts/collect_direct_metadata.py`](../scripts/collect_direct_metadata.py).
+The collector uses GitHub's repository API and PyPI's package JSON API,
+without Libraries.io. The generator can still add direct Conda, Docker Hub,
+and PyPI download information. Its documented score inputs are:
 
 - One-point project properties: homepage and description, repository, license,
   common license, multiple releases, semantic-versioned stable release, recent
@@ -23,6 +28,14 @@ and its best-of generator. Its documented inputs are:
 
 See the upstream [project-quality score documentation](https://github.com/best-of-lists/best-of-generator#project-quality-score)
 for the base formula and its limitations.
+
+This source change can shift ranks because Libraries.io's SourceRank and
+dependent-project counts are no longer available. GitHub star and fork counts,
+repository activity, package releases, and the Julia and citation adjustments
+remain available. A GitHub or PyPI 404 is recorded as a warning and retains
+the curated project; authentication failures, throttling, malformed responses,
+and provider outages stop the run. Generated history is checked against every
+curated project name and category before an update PR is published.
 
 ## Best-of-PS adjustment
 
@@ -72,7 +85,7 @@ Their sum is rounded to an integer before it is added to the upstream integer
 score. Generated history records `upstream_projectrank`, `julia_adjustment`,
 `citation_adjustment`, `bestps_adjustment`, and the final `projectrank`.
 
-The implementation is shared by generation and validation in
+The Julia and citation adjustment implementation is shared by generation and validation in
 [`scripts/score_adjustments.py`](../scripts/score_adjustments.py),
 [`scripts/best_of_score_extension.py`](../scripts/best_of_score_extension.py),
 and [`scripts/validate_applied_scores.py`](../scripts/validate_applied_scores.py).

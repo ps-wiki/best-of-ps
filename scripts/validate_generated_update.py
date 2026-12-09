@@ -11,6 +11,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import yaml
+
 
 HISTORY_RE = re.compile(r"^history/(\d{4}-\d{2}-\d{2})_(changes|projects)\.(md|csv)$")
 ALLOWED_STATIC_FILES = {"README.md", "latest-changes.md"}
@@ -221,6 +223,43 @@ def validate_generated_consistency(files: list[str]) -> list[str]:
     return errors
 
 
+def validate_curated_coverage(files: list[str], projects_path: Path) -> list[str]:
+    history_csvs = [
+        path for path in files
+        if HISTORY_RE.fullmatch(path) and path.endswith("_projects.csv")
+    ]
+    if len(history_csvs) != 1:
+        return []
+    document = yaml.safe_load(projects_path.read_text(encoding="utf-8"))
+    projects = document.get("projects") if isinstance(document, dict) else None
+    if not isinstance(projects, list):
+        raise ValueError(f"{projects_path} has no projects list")
+    expected = {
+        str(project["name"]): str(project["category"])
+        for project in projects
+        if isinstance(project, dict)
+    }
+    with Path(history_csvs[0]).open(newline="", encoding="utf-8") as file:
+        actual = {
+            row.get("name", ""): row.get("category", "")
+            for row in csv.DictReader(file)
+        }
+    errors = []
+    missing = sorted(expected.keys() - actual.keys())
+    extra = sorted(actual.keys() - expected.keys())
+    if missing:
+        errors.append("history CSV is missing curated projects: " + ", ".join(missing))
+    if extra:
+        errors.append("history CSV has uncurated projects: " + ", ".join(extra))
+    for name in sorted(expected.keys() & actual.keys()):
+        if expected[name] != actual[name]:
+            errors.append(
+                f"{name}: generated category {actual[name]!r} differs from curated "
+                f"category {expected[name]!r}"
+            )
+    return errors
+
+
 def unexpected_diff_check_lines(
     output: str, *, allow_upstream_eof_blank_line: bool
 ) -> list[str]:
@@ -237,6 +276,7 @@ def unexpected_diff_check_lines(
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-ref", default="origin/main")
+    parser.add_argument("--projects", type=Path, default=Path("projects.yaml"))
     parser.add_argument(
         "--working-tree",
         action="store_true",
@@ -256,6 +296,7 @@ def main() -> int:
         errors.extend(validate_text_files(files))
         errors.extend(validate_history_csv(files))
         errors.extend(validate_generated_consistency(files))
+        errors.extend(validate_curated_coverage(files, args.projects))
 
         diff_check = subprocess.run(
             [
@@ -273,7 +314,7 @@ def main() -> int:
         )
         if diff_check_lines:
             errors.append("git diff --check failed:\n" + "\n".join(diff_check_lines))
-    except (OSError, subprocess.CalledProcessError, UnicodeError) as exc:
+    except (OSError, ValueError, yaml.YAMLError, subprocess.CalledProcessError, UnicodeError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
 

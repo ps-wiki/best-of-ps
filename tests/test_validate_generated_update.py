@@ -1,10 +1,14 @@
+import os
+import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 
 from scripts.validate_generated_update import (
     changed_files,
     diff_reference,
     unexpected_diff_check_lines,
+    validate_curated_coverage,
 )
 
 
@@ -70,6 +74,34 @@ class DiffCheckCompatibilityTests(unittest.TestCase):
                 allow_upstream_eof_blank_line=True,
             ),
             ["README.md:4: trailing whitespace."],
+        )
+
+
+class CuratedCoverageTests(unittest.TestCase):
+    def test_missing_project_and_category_change_are_rejected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            original = Path.cwd()
+            os.chdir(directory)
+            try:
+                Path("history").mkdir()
+                Path("projects.yaml").write_text(
+                    "projects:\n"
+                    "  - {name: Alpha, category: tools}\n"
+                    "  - {name: Beta, category: data}\n",
+                    encoding="utf-8",
+                )
+                Path("history/2026-12-10_projects.csv").write_text(
+                    "name,category\nAlpha,data\n", encoding="utf-8"
+                )
+                errors = validate_curated_coverage(
+                    ["history/2026-12-10_projects.csv"], Path("projects.yaml")
+                )
+            finally:
+                os.chdir(original)
+        self.assertIn("history CSV is missing curated projects: Beta", errors)
+        self.assertIn(
+            "Alpha: generated category 'data' differs from curated category 'tools'",
+            errors,
         )
 
 
