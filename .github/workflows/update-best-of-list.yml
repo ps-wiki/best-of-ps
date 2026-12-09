@@ -63,16 +63,19 @@ jobs:
             --output metadata/generated/citation_metrics.json
       - name: validate-collected-metrics
         run: python scripts/validate_collected_metrics.py
-      - name: verify Libraries.io metadata access
+      - name: collect direct GitHub and PyPI metadata
         env:
-          LIBRARIES_KEY: ${{ secrets.LIBRARIES_KEY }}
-        run: python scripts/check_libraries_api.py
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/collect_direct_metadata.py \
+            --output metadata/generated/projects_enriched.yaml
       - name: update-best-of-list
         id: generator
         uses: best-of-lists/best-of-update-action@v0.8.5
         with:
-          libraries_key: ${{ secrets.LIBRARIES_KEY }}
+          libraries_key: ""
           github_key: ${{ secrets.PAT_TOKEN }}
+          projects_file: metadata/generated/projects_enriched.yaml
       - name: set generated history date
         run: echo "HISTORY_DATE=$(date -u '+%Y-%m-%d')" >> "$GITHUB_ENV"
       - name: validate-applied-score-adjustments
