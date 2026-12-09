@@ -76,6 +76,23 @@ class FinishWorkflowTests(unittest.TestCase):
         self.assertIn('git ls-remote --exit-code --heads origin "${BRANCH_PREFIX}${VERSION}"', version_check)
         self.assertIn("date '+%Y.%m.%d-%H.%M'", version_check)
 
+    def test_feature_branch_update_is_validated_without_publishing(self):
+        for step in (
+            "create-update-branch",
+            "push-update",
+            "create-pull-request",
+            "create-release",
+        ):
+            start = UPDATE_WORKFLOW.index(f"- name: {step}")
+            section = UPDATE_WORKFLOW[start : start + 220]
+            self.assertIn("github.ref_name == github.event.repository.default_branch", section)
+        validation = UPDATE_WORKFLOW[
+            UPDATE_WORKFLOW.index("- name: validate generated weekly update") :
+            UPDATE_WORKFLOW.index("- name: push-update")
+        ]
+        self.assertIn('base_ref="$GITHUB_SHA"', validation)
+        self.assertIn("retain validated feature-branch preview", UPDATE_WORKFLOW)
+
     def test_updater_post_processes_generated_wording(self):
         wording = UPDATE_WORKFLOW[
             UPDATE_WORKFLOW.index("- name: soften generated dead-project wording") :

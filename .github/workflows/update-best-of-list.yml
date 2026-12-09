@@ -34,12 +34,14 @@ jobs:
             echo "VERSION=$(date '+%Y.%m.%d-%H.%M')" >> "$GITHUB_ENV"
           fi
       - name: create-update-branch
+        if: ${{ github.ref_name == github.event.repository.default_branch }}
         uses: peterjgrainger/action-create-branch@v4.0.0
         env:
           GITHUB_TOKEN: ${{ secrets.PAT_TOKEN }}
         with:
           branch: "${{ env.BRANCH_PREFIX }}${{ env.VERSION }}"
       - uses: actions/checkout@v6
+        if: ${{ github.ref_name == github.event.repository.default_branch }}
         with:
           fetch-depth: 0
           ref: ${{ env.BRANCH_PREFIX }}${{ env.VERSION }}
@@ -133,11 +135,16 @@ jobs:
         run: python scripts/normalize_generated_project_count.py
       - name: validate generated weekly update
         run: |
+          base_ref=origin/main
+          if [[ "$GITHUB_REF_NAME" != "$DEFAULT_BRANCH" ]]; then
+            base_ref="$GITHUB_SHA"
+          fi
           python scripts/validate_generated_update.py \
-            --base-ref origin/main \
+            --base-ref "$base_ref" \
             --working-tree \
             --allow-upstream-eof-blank-line
       - name: push-update
+        if: ${{ github.ref_name == github.event.repository.default_branch }}
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           branch: ${{ env.BRANCH_PREFIX }}${{ env.VERSION  }}
@@ -148,6 +155,7 @@ jobs:
           skip_dirty_check: true
           commit_options: "--allow-empty"
       - name: create-pull-request
+        if: ${{ github.ref_name == github.event.repository.default_branch }}
         shell: bash
         run: |
           # Stops script execution if a command has an error
@@ -158,6 +166,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.PAT_TOKEN }}
       - name: create-release
+        if: ${{ github.ref_name == github.event.repository.default_branch }}
         shell: bash
         run: |
           gh release create "${VERSION}" \
@@ -171,6 +180,17 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: generated-update-diagnostics
+          path: |
+            README.md
+            latest-changes.md
+            history/${{ env.HISTORY_DATE }}_projects.csv
+            history/${{ env.HISTORY_DATE }}_changes.md
+          retention-days: 7
+      - name: retain validated feature-branch preview
+        if: ${{ success() && github.ref_name != github.event.repository.default_branch }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: feature-branch-update-preview
           path: |
             README.md
             latest-changes.md
