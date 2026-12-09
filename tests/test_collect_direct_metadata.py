@@ -45,11 +45,11 @@ class DirectMetadataTests(unittest.TestCase):
         self.assertEqual(output["projects"][0]["homepage"], "https://github.com/owner/repo")
         self.assertEqual(output["projects"][0]["star_count"], 12)
         self.assertEqual(output["projects"][0]["release_count"], 2)
-        self.assertEqual(output["projects"][0]["latest_stable_release_number"], "1.2.0")
         self.assertEqual(
-            output["projects"][0]["latest_stable_release_published_at"],
+            output["projects"][0]["pypi_latest_release_published_at"],
             datetime(2026, 12, 2),
         )
+        self.assertNotIn("latest_stable_release_number", output["projects"][0])
         github_fetch.assert_called_once_with("owner/repo", token="test-token", timeout=5)
         pypi_fetch.assert_called_once_with(
             "https://pypi.org/pypi/example/json", timeout=5
