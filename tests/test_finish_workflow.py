@@ -67,6 +67,15 @@ class FinishWorkflowTests(unittest.TestCase):
         self.assertIn("--working-tree", section)
         self.assertIn("--allow-upstream-eof-blank-line", section)
 
+    def test_updater_avoids_existing_tags_and_generated_branches(self):
+        version_check = UPDATE_WORKFLOW[
+            UPDATE_WORKFLOW.index("- name: check-version-tag") :
+            UPDATE_WORKFLOW.index("- name: create-update-branch")
+        ]
+        self.assertIn('git show-ref --tags --verify --quiet -- "refs/tags/${{ env.VERSION }}"', version_check)
+        self.assertIn('git ls-remote --exit-code --heads origin "${BRANCH_PREFIX}${VERSION}"', version_check)
+        self.assertIn("date '+%Y.%m.%d-%H.%M'", version_check)
+
     def test_updater_post_processes_generated_wording(self):
         wording = UPDATE_WORKFLOW[
             UPDATE_WORKFLOW.index("- name: soften generated dead-project wording") :
