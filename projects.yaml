@@ -2067,3 +2067,9 @@ projects:
     docs_url: https://ramirocrc.github.io/odys/
     license: MIT
     description: Stochastic scheduling of an energy asset portfolio across electricity markets
+  - name: GridMargin
+    category: steady-state
+    labels: ["python"]
+    github_id: nazeeh111/GridMargin
+    license: MIT
+    description: Checks joint renewable, storage and demand flexibility on radial three-phase feeders with replayable AC certificates
