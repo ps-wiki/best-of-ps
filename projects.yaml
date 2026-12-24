@@ -2067,6 +2067,17 @@ projects:
     docs_url: https://ramirocrc.github.io/odys/
     license: MIT
     description: Stochastic scheduling of an energy asset portfolio across electricity markets
+  - name: OpenFlux
+    category: steady-state
+    labels: ["rust", "python", "gha"]
+    github_id: d1ff1cult0/OpenFlux
+    # pypi_id:
+    # conda_id:
+    # dockerhub_id:
+    homepage: https://openflux.eu
+    docs_url: https://openflux.eu/engineer/install
+    license: Apache-2
+    description: AC/DC power flow, outage screening and PV curves in Rust, Python and the browser
   - name: GridMargin
     category: steady-state
     labels: ["python"]
