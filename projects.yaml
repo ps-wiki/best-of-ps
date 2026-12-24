@@ -2078,3 +2078,9 @@ projects:
     docs_url: https://openflux.eu/engineer/install
     license: Apache-2
     description: AC/DC power flow, outage screening and PV curves in Rust, Python and the browser
+  - name: GridMargin
+    category: steady-state
+    labels: ["python"]
+    github_id: nazeeh111/GridMargin
+    license: MIT
+    description: Checks joint renewable, storage and demand flexibility on radial three-phase feeders with replayable AC certificates
