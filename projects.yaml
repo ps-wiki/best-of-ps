@@ -2032,6 +2032,14 @@ projects:
     license: CC-BY-4.0
     description: Collaborative dynamic library
     homepage: https://colib.net/
+  - name: grid-operator-sim
+    category: education
+    resource: True
+    labels: ["python", "gha"]
+    github_id: Kursat6155/grid-operator-sim
+    license: MIT
+    description: Frequency, adequacy, cascade and operator models with teaching pages and a browser game
+    homepage: https://kursat6155.github.io/grid-operator-sim/
 
 # --- Database Management ---
   - name: dsgrid
