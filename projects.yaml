@@ -2040,6 +2040,13 @@ projects:
     license: MIT
     description: Frequency, adequacy, cascade and operator models with teaching pages and a browser game
     homepage: https://kursat6155.github.io/grid-operator-sim/
+  - name: power-systems-notebooks
+    category: education
+    resource: True
+    labels: ["python", "gha"]
+    github_id: Kursat6155/power-systems-notebooks
+    license: MIT
+    description: Load flow, short circuit, dispatch, reliability and N-1 notebooks that run in Google Colab
 
 # --- Database Management ---
   - name: dsgrid
