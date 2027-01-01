@@ -12,7 +12,7 @@
 <p align="center">
     <a href="https://best-of.org" title="Best-of Badge"><img src="http://bit.ly/3o3EHNN"></a>
     <a href="https://doi.org/10.5281/zenodo.14941137"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.14941137.svg" alt="DOI"></a>
-    <a href="#Contents" title="Project Count"><img src="https://img.shields.io/badge/projects-174-blue.svg?color=5ac4bf"></a>
+    <a href="#Contents" title="Project Count"><img src="https://img.shields.io/badge/projects-176-blue.svg?color=5ac4bf"></a>
     <a href="CONTRIBUTING.md" title="Contributions are welcome"><img src="https://img.shields.io/badge/contributions-welcome-green.svg"></a>
     <img alt="GitHub Created At" src="https://img.shields.io/github/created-at/ps-wiki/best-of-ps">
     <a href="https://github.com/ps-wiki/best-of-ps/releases" title="Best-of Updates"><img src="https://img.shields.io/github/release-date/ps-wiki/best-of-ps?color=green&label=updated"></a>
@@ -21,7 +21,7 @@
     <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/ps-wiki/best-of-ps">
 </p>
 
-This curated list contains 174 open-source projects with a total of 60K stars grouped into 16 categories. All projects are ranked by a project-popularity score calculated from metadata collected from GitHub, package managers, JuliaPkgStats, and OpenAlex where applicable. The score is an empirical comparison signal, not a direct measure of software quality. If you like to add or update projects, feel free to open an [issue](https://github.com/ps-wiki/best-of-ps/issues/new/choose), submit a [pull request](https://github.com/ps-wiki/best-of-ps/pulls), or directly edit the [projects.yaml](https://github.com/ps-wiki/best-of-ps/edit/main/projects.yaml). Contributions are very welcome!
+This curated list contains 176 open-source projects with a total of 63K stars grouped into 16 categories. All projects are ranked by a project-popularity score calculated from metadata collected from GitHub, package managers, JuliaPkgStats, and OpenAlex where applicable. The score is an empirical comparison signal, not a direct measure of software quality. If you like to add or update projects, feel free to open an [issue](https://github.com/ps-wiki/best-of-ps/issues/new/choose), submit a [pull request](https://github.com/ps-wiki/best-of-ps/pulls), or directly edit the [projects.yaml](https://github.com/ps-wiki/best-of-ps/edit/main/projects.yaml). Contributions are very welcome!
 
 ## Contents
 
@@ -39,7 +39,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 - [Power-System Data](#power-system-data) _16 projects_
 - [Power Electronics](#power-electronics) _1 projects_
 - [Data Management](#data-management) _13 projects_
-- [Educational Resources](#educational-resources) _11 projects_
+- [Educational Resources](#educational-resources) _13 projects_
 - [Large-Language-Model Application](#large-language-model-application) _5 projects_
 
 ## Explanation
@@ -79,14 +79,14 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://ltb.curent.org/">LTB ANDES</a></b> (🥇34 ·  ⭐ 400) - Transient Stability Simulator; CURENT LTB. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://ltb.curent.org/">LTB ANDES</a></b> (🥇35 ·  ⭐ 410) - Transient Stability Simulator; CURENT LTB. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/CURENT/andes) (👨‍💻 31 · 🔀 170 · 📦 47 · 📋 91 - 19% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/CURENT/andes) (👨‍💻 33 · 🔀 180 · 📦 47 · 📋 100 - 29% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/CURENT/andes
 	```
-- [PyPi](https://pypi.org/project/andes/) (📥 19K / month · ⏱️ 12.03.2026):
+- [PyPi](https://pypi.org/project/andes/) (📥 20K / month · ⏱️ 12.03.2026):
 	```
 	pip install andes
 	```
@@ -98,50 +98,50 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	docker pull CURENT/andes
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/Andes) (📥 4 / month):
+- [Julia](https://juliahub.com/ui/Packages/General/Andes) (📥 5 / month):
 	```
 	import Pkg; Pkg.add("Andes")
 	```
-- Paper (📚 206 citations): [10.1109/TPWRS.2020.3017019](https://doi.org/10.1109/TPWRS.2020.3017019)
+- Paper (📚 210 citations): [10.1109/TPWRS.2020.3017019](https://doi.org/10.1109/TPWRS.2020.3017019)
 </details>
-<details><summary><b><a href="https://dpsim.fein-aachen.org/">DPsim</a></b> (🥇31 ·  ⭐ 150 · 📈) - Simulation for both EMT and phasor. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://dpsim.fein-aachen.org/">DPsim</a></b> (🥇31 ·  ⭐ 150) - Simulation for both EMT and phasor. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/sogno-platform/dpsim) (👨‍💻 49 · 🔀 96 · 📦 3 · 📋 250 - 43% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/sogno-platform/dpsim) (👨‍💻 49 · 🔀 97 · 📦 3 · 📋 250 - 43% open · ⏱️ 14.12.2026):
 
 	```
 	git clone https://github.com/sogno-platform/dpsim
 	```
-- [PyPi](https://pypi.org/project/dpsim/) (📥 660 / month · ⏱️ 14.08.2026):
+- [PyPi](https://pypi.org/project/dpsim/) (📥 720 / month · ⏱️ 14.08.2026):
 	```
 	pip install dpsim
 	```
-- Papers (📚 193 citations): [10.1016/j.softx.2019.100253](https://doi.org/10.1016/j.softx.2019.100253), [10.1109/OSMSES58477.2023.10089718](https://doi.org/10.1109/OSMSES58477.2023.10089718), [10.1049/tje2.12208](https://doi.org/10.1049/tje2.12208), [10.1109/OSMSES54027.2022.9769135](https://doi.org/10.1109/OSMSES54027.2022.9769135), [10.3390/en14237989](https://doi.org/10.3390/en14237989), [10.3390/en14071860](https://doi.org/10.3390/en14071860), [10.3390/en13153879](https://doi.org/10.3390/en13153879), [10.1109/ICCEP.2017.8004805](https://doi.org/10.1109/ICCEP.2017.8004805), [10.1109/EI2.2017.8245739](https://doi.org/10.1109/EI2.2017.8245739)
+- Papers (📚 194 citations): [10.1016/j.softx.2019.100253](https://doi.org/10.1016/j.softx.2019.100253), [10.1109/OSMSES58477.2023.10089718](https://doi.org/10.1109/OSMSES58477.2023.10089718), [10.1049/tje2.12208](https://doi.org/10.1049/tje2.12208), [10.1109/OSMSES54027.2022.9769135](https://doi.org/10.1109/OSMSES54027.2022.9769135), [10.3390/en14237989](https://doi.org/10.3390/en14237989), [10.3390/en14071860](https://doi.org/10.3390/en14071860), [10.3390/en13153879](https://doi.org/10.3390/en13153879), [10.1109/ICCEP.2017.8004805](https://doi.org/10.1109/ICCEP.2017.8004805), [10.1109/EI2.2017.8245739](https://doi.org/10.1109/EI2.2017.8245739)
 </details>
 <details><summary><b><a href="https://www.nlr.gov/analysis/sienna">PowerSimulationsDynamics.jl</a></b> (🥈28 ·  ⭐ 230) - Dynamic Power System simulations; NREL Sienna. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Sienna-Platform/PowerSimulationsDynamics.jl) (👨‍💻 18 · 🔀 63 · 📋 160 - 29% open · ⏱️ 06.11.2026):
+- [GitHub](https://github.com/Sienna-Platform/PowerSimulationsDynamics.jl) (👨‍💻 18 · 🔀 63 · 📋 150 - 28% open · ⏱️ 06.11.2026):
 
 	```
 	git clone https://github.com/Sienna-Platform/PowerSimulationsDynamics.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/PowerSimulationsDynamics) (📥 210 / month):
+- [Julia](https://juliahub.com/ui/Packages/General/PowerSimulationsDynamics) (📥 200 / month):
 	```
 	import Pkg; Pkg.add("PowerSimulationsDynamics")
 	```
-- Papers (📚 147 citations): [arXiv:2308.02921](https://arxiv.org/abs/2308.02921), [10.1109/TPWRS.2023.3303291](https://doi.org/10.1109/TPWRS.2023.3303291)
+- Papers (📚 148 citations): [arXiv:2308.02921](https://arxiv.org/abs/2308.02921), [10.1109/TPWRS.2023.3303291](https://doi.org/10.1109/TPWRS.2023.3303291)
 </details>
-<details><summary><b><a href="https://doc.openipsl.org/">OpenIPSL</a></b> (🥈25 ·  ⭐ 110) - A Power System Library written in the Modelica. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/modelica.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://doc.openipsl.org/">OpenIPSL</a></b> (🥈24 ·  ⭐ 110 · 📉) - A Power System Library written in the Modelica. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/modelica.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/OpenIPSL/OpenIPSL) (👨‍💻 37 · 🔀 67 · 📥 540 · 📋 190 - 22% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/OpenIPSL/OpenIPSL) (👨‍💻 38 · 🔀 67 · 📥 540 · 📋 180 - 12% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/OpenIPSL/OpenIPSL
 	```
-- Paper (📚 30 citations): [10.1016/j.softx.2022.101277](https://doi.org/10.1016/j.softx.2022.101277)
+- Paper (📚 31 citations): [10.1016/j.softx.2022.101277](https://doi.org/10.1016/j.softx.2022.101277)
 </details>
 <details><summary><b><a href="http://dynawo.org">Dynaωo</a></b> (🥈23 ·  ⭐ 120) - C++/Modelica simulation tools for power systems. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/modelica.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/dynawo/dynawo) (👨‍💻 69 · 🔀 36 · 📥 51K · 📋 1.9K - 14% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/dynawo/dynawo) (👨‍💻 69 · 🔀 37 · 📥 52K · 📋 2K - 14% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/dynawo/dynawo
@@ -163,13 +163,13 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/changgang/steps
 	```
-- [PyPi](https://pypi.org/project/stepspy/) (📥 320 / month · ⏱️ 23.09.2026):
+- [PyPi](https://pypi.org/project/stepspy/) (📥 410 / month · ⏱️ 23.09.2026):
 	```
 	pip install stepspy
 	```
 - Papers (📚 65 citations): [10.1109/TPWRS.2020.3045102](https://doi.org/10.1109/TPWRS.2020.3045102), [10.1016/j.ijepes.2023.109509](https://doi.org/10.1016/j.ijepes.2023.109509), [10.1016/j.ijepes.2025.110651](https://doi.org/10.1016/j.ijepes.2025.110651)
 </details>
-<details><summary><b><a href="https://github.com/modelica-3rdparty/PowerSystems">PowerSystems</a></b> (🥉13 ·  ⭐ 82) - Modelica 3rd party library for electrical power.. <code><a href="https://tldrlegal.com/search?q=Modelica%20License%202">❗️Modelica License 2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/modelica.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/modelica-3rdparty/PowerSystems">PowerSystems</a></b> (🥉14 ·  ⭐ 82) - Modelica 3rd party library for electrical power.. <code><a href="https://tldrlegal.com/search?q=Modelica%20License%202">❗️Modelica License 2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/modelica.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/modelica-3rdparty/PowerSystems) (👨‍💻 10 · 🔀 38 · 📋 41 - 34% open · ⏱️ 02.10.2026):
 
@@ -177,14 +177,14 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	git clone https://github.com/modelica-3rdparty/PowerSystems
 	```
 </details>
-<details><summary><b><a href="https://www.epri.com/OpenDER">OpenDER</a></b> (🥉12 ·  ⭐ 77 · 💤) - Inverter-based DER simulation. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://www.epri.com/OpenDER">OpenDER</a></b> (🥉12 ·  ⭐ 78 · 💤) - Inverter-based DER simulation. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/epri-dev/OpenDER) (👨‍💻 2 · 🔀 33 · 📦 5 · ⏱️ 15.04.2025):
 
 	```
 	git clone https://github.com/epri-dev/OpenDER
 	```
-- [PyPi](https://pypi.org/project/opender/) (📥 4.6K / month · ⏱️ 13.04.2025):
+- [PyPi](https://pypi.org/project/opender/) (📥 4.2K / month · ⏱️ 13.04.2025):
 	```
 	pip install opender
 	```
@@ -202,30 +202,30 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://eroots.tech/veragrid-gslv">VeraGrid</a></b> (🥇26 ·  ⭐ 660) - Cross-platform power systems software, power flows,.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://eroots.tech/veragrid-gslv">VeraGrid</a></b> (🥇26 ·  ⭐ 670) - Cross-platform power systems software, power flows,.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/SanPen/VeraGrid) (👨‍💻 60 · 🔀 150 · 📥 82 · 📋 320 - 4% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/SanPen/VeraGrid
 	```
-- [PyPi](https://pypi.org/project/veragrid/) (📥 2.7K / month · ⏱️ 22.12.2026):
+- [PyPi](https://pypi.org/project/veragrid/) (📥 2.6K / month · ⏱️ 22.12.2026):
 	```
 	pip install veragrid
 	```
 </details>
 <details><summary><b><a href="https://xyce.sandia.gov/">Xyce</a></b> (🥉17 ·  ⭐ 210) - The Xyce Parallel Electronic Simulator. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Xyce/Xyce) (👨‍💻 8 · 🔀 32 · 📥 1.4K · 📋 130 - 36% open · ⏱️ 07.12.2026):
+- [GitHub](https://github.com/Xyce/Xyce) (👨‍💻 8 · 🔀 34 · 📥 1.4K · 📋 130 - 37% open · ⏱️ 07.12.2026):
 
 	```
 	git clone https://github.com/Xyce/Xyce
 	```
-- [PyPi](https://pypi.org/project/xyce/) (📥 120 / month · ⏱️ 05.01.2022):
+- [PyPi](https://pypi.org/project/xyce/) (📥 100 / month · ⏱️ 05.01.2022):
 	```
 	pip install xyce
 	```
-- [Conda](https://anaconda.org/vlsida-eda/xyce) (📥 5.7K · ⏱️ 25.03.2025):
+- [Conda](https://anaconda.org/vlsida-eda/xyce) (📥 5.9K · ⏱️ 25.03.2025):
 	```
 	conda install -c vlsida-eda xyce
 	```
@@ -247,12 +247,12 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <details><summary><b><a href="https://www.pandapower.org/">pandapower</a></b> (🥇46 ·  ⭐ 1.4K) - Convenient Power System Modelling and Analysis. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/e2nIEE/pandapower) (👨‍💻 200 · 🔀 660 · 📦 640 · 📋 1.2K - 14% open · ⏱️ 07.12.2026):
+- [GitHub](https://github.com/e2nIEE/pandapower) (👨‍💻 200 · 🔀 680 · 📦 640 · 📋 1.3K - 16% open · ⏱️ 07.12.2026):
 
 	```
 	git clone https://github.com/e2nIEE/pandapower
 	```
-- [PyPi](https://pypi.org/project/pandapower/) (📥 730K / month · ⏱️ 07.10.2026):
+- [PyPi](https://pypi.org/project/pandapower/) (📥 640K / month · ⏱️ 07.10.2026):
 	```
 	pip install pandapower
 	```
@@ -264,69 +264,69 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	docker pull pauldepraz/pandapowerapi
 	```
-- Paper (📚 1864 citations): [10.1109/TPWRS.2018.2829021](https://doi.org/10.1109/TPWRS.2018.2829021)
+- Paper (📚 1892 citations): [10.1109/TPWRS.2018.2829021](https://doi.org/10.1109/TPWRS.2018.2829021)
 </details>
 <details><summary><b><a href="https://pypsa.org">PyPSA</a></b> (🥇42 ·  ⭐ 2.3K) - Python for Power System Analysis. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/PyPSA/PyPSA) (👨‍💻 140 · 🔀 760 · 📦 370 · 📋 780 - 26% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/PyPSA/PyPSA) (👨‍💻 140 · 🔀 780 · 📦 370 · 📋 800 - 29% open · ⏱️ 26.12.2026):
 
 	```
 	git clone https://github.com/PyPSA/PyPSA
 	```
-- [PyPi](https://pypi.org/project/pypsa/) (📥 140K / month · ⏱️ 09.10.2026):
+- [PyPi](https://pypi.org/project/pypsa/) (📥 130K / month · ⏱️ 09.10.2026):
 	```
 	pip install pypsa
 	```
-- [Conda](https://anaconda.org/conda-forge/pypsa) (📥 370K · ⏱️ 12.10.2026):
+- [Conda](https://anaconda.org/conda-forge/pypsa) (📥 380K · ⏱️ 12.10.2026):
 	```
 	conda install -c conda-forge pypsa
 	```
-- Paper (📚 1107 citations): [10.5334/jors.188](https://doi.org/10.5334/jors.188)
+- Paper (📚 1119 citations): [10.5334/jors.188](https://doi.org/10.5334/jors.188)
 </details>
-<details><summary><b><a href="https://github.com/PowerGridModel/power-grid-model">Power Grid Model</a></b> (🥇36 ·  ⭐ 270) - Steady-state distribution power system analysis. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/PowerGridModel/power-grid-model">Power Grid Model</a></b> (🥇35 ·  ⭐ 270 · 📉) - Steady-state distribution power system analysis. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/PowerGridModel/power-grid-model) (👨‍💻 53 · 🔀 90 · 📥 3.9K · 📦 42 · 📋 370 - 35% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/PowerGridModel/power-grid-model) (👨‍💻 53 · 🔀 90 · 📥 3.8K · 📦 42 · 📋 380 - 37% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/PowerGridModel/power-grid-model
 	```
-- [PyPi](https://pypi.org/project/power-grid-model/) (📥 100K / month · ⏱️ 23.12.2026):
+- [PyPi](https://pypi.org/project/power-grid-model/) (📥 83K / month · ⏱️ 29.12.2026):
 	```
 	pip install power-grid-model
 	```
-- [Conda](https://anaconda.org/conda-forge/power-grid-model) (📥 5.8M · ⏱️ 23.12.2026):
+- [Conda](https://anaconda.org/conda-forge/power-grid-model) (📥 5.8M · ⏱️ 29.12.2026):
 	```
 	conda install -c conda-forge power-grid-model
 	```
-- Paper (📚 24 citations): [10.1049/icp.2023.0633](https://doi.org/10.1049/icp.2023.0633)
+- Paper (📚 26 citations): [10.1049/icp.2023.0633](https://doi.org/10.1049/icp.2023.0633)
 </details>
-<details><summary><b><a href="https://matpower.org/">MATPOWER</a></b> (🥇34 ·  ⭐ 610) - Steady state power flow simulation. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/octave.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://matpower.org/">MATPOWER</a></b> (🥇34 ·  ⭐ 620) - Steady state power flow simulation. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/octave.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/MATPOWER/matpower) (👨‍💻 24 · 🔀 190 · 📥 860K · 📋 230 - 7% open · ⏱️ 12.12.2026):
+- [GitHub](https://github.com/MATPOWER/matpower) (👨‍💻 24 · 🔀 190 · 📥 860K · 📋 230 - 7% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/MATPOWER/matpower
 	```
-- [Docker Hub](https://hub.docker.com/r/matpower/matpower) (📥 32K · ⏱️ 13.12.2026):
+- [Docker Hub](https://hub.docker.com/r/matpower/matpower) (📥 32K · ⏱️ 30.12.2026):
 	```
 	docker pull matpower/matpower
 	```
-- Paper (📚 8012 citations): [10.1109/TPWRS.2010.2051168](https://doi.org/10.1109/TPWRS.2010.2051168)
+- Paper (📚 8070 citations): [10.1109/TPWRS.2010.2051168](https://doi.org/10.1109/TPWRS.2010.2051168)
 </details>
 <details><summary><b><a href="https://lanl-ansi.github.io/PowerModels.jl/stable/">PowerModels.jl</a></b> (🥇34 ·  ⭐ 490) - Power Network Optimization. <code><a href="https://tldrlegal.com/search?q=BSD">❗️BSD</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/lanl-ansi/PowerModels.jl) (👨‍💻 33 · 🔀 170 · 📋 520 - 17% open · ⏱️ 30.11.2026):
+- [GitHub](https://github.com/lanl-ansi/PowerModels.jl) (👨‍💻 33 · 🔀 170 · 📋 520 - 18% open · ⏱️ 30.11.2026):
 
 	```
 	git clone https://github.com/lanl-ansi/PowerModels.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/PowerModels) (📥 3.7K / month):
+- [Julia](https://juliahub.com/ui/Packages/General/PowerModels) (📥 4.1K / month):
 	```
 	import Pkg; Pkg.add("PowerModels")
 	```
-- Paper (📚 465 citations): [10.23919/PSCC.2018.8442948](https://doi.org/10.23919/PSCC.2018.8442948)
+- Paper (📚 471 citations): [10.23919/PSCC.2018.8442948](https://doi.org/10.23919/PSCC.2018.8442948)
 </details>
-<details><summary><b><a href="https://pypsa.org">PyPSA-Eur</a></b> (🥈31 ·  ⭐ 650) - Sector-Coupled Optimisation Model of the European Energy.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://pypsa.org">PyPSA-Eur</a></b> (🥈31 ·  ⭐ 660) - Sector-Coupled Optimisation Model of the European Energy.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/PyPSA/pypsa-eur) (👨‍💻 130 · 🔀 510 · 📋 760 - 26% open · ⏱️ 22.12.2026):
 
@@ -337,16 +337,16 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	docker pull nimfetrisa/pypsa-eur
 	```
-- Papers (📚 1182 citations): [10.1016/j.esr.2018.08.012](https://doi.org/10.1016/j.esr.2018.08.012), [10.1016/j.joule.2023.06.016](https://doi.org/10.1016/j.joule.2023.06.016), [10.1016/j.joule.2022.04.016](https://doi.org/10.1016/j.joule.2022.04.016)
+- Papers (📚 1190 citations): [10.1016/j.esr.2018.08.012](https://doi.org/10.1016/j.esr.2018.08.012), [10.1016/j.joule.2023.06.016](https://doi.org/10.1016/j.joule.2023.06.016), [10.1016/j.joule.2022.04.016](https://doi.org/10.1016/j.joule.2022.04.016)
 </details>
 <details><summary><b><a href="rwl.github.io/PYPOWER/api/">PYPOWER</a></b> (🥈31 ·  ⭐ 420) - Port of MATPOWER to Python. <code><a href="https://tldrlegal.com/search?q=BSD">❗️BSD</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/rwl/PYPOWER) (👨‍💻 22 · 🔀 130 · 📦 180 · 📋 58 - 74% open · ⏱️ 01.08.2026):
+- [GitHub](https://github.com/rwl/PYPOWER) (👨‍💻 22 · 🔀 130 · 📦 180 · 📋 60 - 75% open · ⏱️ 01.08.2026):
 
 	```
 	git clone https://github.com/rwl/PYPOWER
 	```
-- [PyPi](https://pypi.org/project/PYPOWER/) (📥 49K / month · ⏱️ 01.08.2026):
+- [PyPi](https://pypi.org/project/PYPOWER/) (📥 46K / month · ⏱️ 01.08.2026):
 	```
 	pip install PYPOWER
 	```
@@ -354,61 +354,61 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	conda install -c invenia pypower
 	```
-- [Docker Hub](https://hub.docker.com/r/hwanghust/pypower) (📥 100 · ⏱️ 19.05.2019):
+- [Docker Hub](https://hub.docker.com/r/hwanghust/pypower) (📥 110 · ⏱️ 19.05.2019):
 	```
 	docker pull hwanghust/pypower
 	```
-- Paper (📚 8012 citations): [10.1109/TPWRS.2010.2051168](https://doi.org/10.1109/TPWRS.2010.2051168)
+- Paper (📚 8070 citations): [10.1109/TPWRS.2010.2051168](https://doi.org/10.1109/TPWRS.2010.2051168)
 </details>
-<details><summary><b><a href="https://pypsa-meets-earth.github.io/">PyPSA-Earth</a></b> (🥈28 ·  ⭐ 390) - Open optimisation model for study energy system.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://pypsa-meets-earth.github.io/">PyPSA-Earth</a></b> (🥈28 ·  ⭐ 400) - Open optimisation model for study energy system.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pypsa-meets-earth/pypsa-earth) (👨‍💻 110 · 🔀 390 · 📋 840 - 41% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/pypsa-meets-earth/pypsa-earth) (👨‍💻 110 · 🔀 390 · 📋 850 - 41% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pypsa-meets-earth/pypsa-earth
 	```
-- Paper (📚 144 citations): [10.1016/j.apenergy.2023.121096](https://doi.org/10.1016/j.apenergy.2023.121096)
+- Paper (📚 146 citations): [10.1016/j.apenergy.2023.121096](https://doi.org/10.1016/j.apenergy.2023.121096)
 </details>
 <details><summary><b><a href="https://www.nlr.gov/analysis/sienna">PowerSimulations.jl</a></b> (🥈27 ·  ⭐ 320) - Power Systems optimization simulation and modeling;.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Sienna-Platform/PowerSimulations.jl) (👨‍💻 59 · 🔀 91 · 📋 510 - 7% open · ⏱️ 12.11.2026):
+- [GitHub](https://github.com/Sienna-Platform/PowerSimulations.jl) (👨‍💻 59 · 🔀 91 · 📋 510 - 7% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/Sienna-Platform/PowerSimulations.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/PowerSimulations) (📥 560 / month):
+- [Julia](https://juliahub.com/ui/Packages/General/PowerSimulations) (📥 580 / month):
 	```
 	import Pkg; Pkg.add("PowerSimulations")
 	```
 </details>
 <details><summary><b><a href="https://www.powsybl.org">PowSyBl Core</a></b> (🥈26 ·  ⭐ 200) - Framework to build power system software. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/java.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/powsybl/powsybl-core) (👨‍💻 150 · 🔀 91 · 📦 100 · 📋 900 - 27% open · ⏱️ 10.12.2026):
+- [GitHub](https://github.com/powsybl/powsybl-core) (👨‍💻 150 · 🔀 94 · 📦 100 · 📋 910 - 27% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/powsybl/powsybl-core
 	```
 </details>
-<details><summary><b><a href="https://energy.mit.edu/genx/">GenX</a></b> (🥈25 ·  ⭐ 370 · 📈) - Configurable capacity expansion model. <code><a href="http://bit.ly/2KucAZR">❗️GPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://energy.mit.edu/genx/">GenX</a></b> (🥈25 ·  ⭐ 370) - Configurable capacity expansion model. <code><a href="http://bit.ly/2KucAZR">❗️GPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/GenXProject/GenX.jl) (👨‍💻 40 · 🔀 160 · 📋 350 - 21% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/GenXProject/GenX.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/GenX) (📥 300 / month):
+- [Julia](https://juliahub.com/ui/Packages/General/GenX) (📥 240 / month):
 	```
 	import Pkg; Pkg.add("GenX")
 	```
 </details>
-<details><summary><b><a href="https://l2rpn.chalearn.org/">LightSim2Grid</a></b> (🥈25 ·  ⭐ 84) - A fast backend for the Grid2Op. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://l2rpn.chalearn.org/">LightSim2Grid</a></b> (🥈25 ·  ⭐ 85) - A fast backend for the Grid2Op. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Grid2op/lightsim2grid) (👨‍💻 13 · 🔀 21 · 📥 370 · 📦 96 · 📋 120 - 37% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/Grid2op/lightsim2grid) (👨‍💻 13 · 🔀 21 · 📥 370 · 📦 97 · 📋 130 - 42% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/Grid2op/lightsim2grid
 	```
-- [PyPi](https://pypi.org/project/LightSim2Grid/) (📥 44K / month · ⏱️ 17.12.2026):
+- [PyPi](https://pypi.org/project/LightSim2Grid/) (📥 48K / month · ⏱️ 17.12.2026):
 	```
 	pip install LightSim2Grid
 	```
@@ -424,7 +424,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/IIT-EnergySystemModels/openTEPES
 	```
-- [PyPi](https://pypi.org/project/openTEPES/) (📥 690 / month · ⏱️ 27.10.2026):
+- [PyPi](https://pypi.org/project/openTEPES/) (📥 700 / month · ⏱️ 27.10.2026):
 	```
 	pip install openTEPES
 	```
@@ -432,7 +432,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 </details>
 <details><summary><b><a href="https://www.nlr.gov/analysis/sienna">PowerNetworkMatrices.jl</a></b> (🥈24 ·  ⭐ 31) - Power systems matrices; NREL Sienna. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Sienna-Platform/PowerNetworkMatrices.jl) (👨‍💻 19 · 🔀 26 · 📋 160 - 22% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/Sienna-Platform/PowerNetworkMatrices.jl) (👨‍💻 19 · 🔀 26 · 📋 170 - 23% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/Sienna-Platform/PowerNetworkMatrices.jl
@@ -449,28 +449,28 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/grid-parity-exchange/Egret
 	```
-- Paper (📚 269 citations): [10.1287/ijoc.2019.0944](https://doi.org/10.1287/ijoc.2019.0944)
+- Paper (📚 276 citations): [10.1287/ijoc.2019.0944](https://doi.org/10.1287/ijoc.2019.0944)
 </details>
 <details><summary><b><a href="https://www.nlr.gov/analysis/sienna">PowerFlows.jl</a></b> (🥈23 ·  ⭐ 31) - Collection of Power Flow solution; NREL Sienna. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Sienna-Platform/PowerFlows.jl) (👨‍💻 18 · 🔀 27 · 📋 240 - 20% open · ⏱️ 06.11.2026):
+- [GitHub](https://github.com/Sienna-Platform/PowerFlows.jl) (👨‍💻 18 · 🔀 28 · 📋 280 - 26% open · ⏱️ 06.11.2026):
 
 	```
 	git clone https://github.com/Sienna-Platform/PowerFlows.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/PowerFlows) (📥 3K / month):
+- [Julia](https://juliahub.com/ui/Packages/General/PowerFlows) (📥 3.1K / month):
 	```
 	import Pkg; Pkg.add("PowerFlows")
 	```
 </details>
 <details><summary><b><a href="https://www.gridpath.io/">GridPath</a></b> (🥈22 ·  ⭐ 140) - Power system planning and operations. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/sylvan-energy/gridpath) (👨‍💻 16 · 🔀 72 · 📥 1.8K · 📦 5 · 📋 360 - 17% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/sylvan-energy/gridpath) (👨‍💻 16 · 🔀 74 · 📥 1.8K · 📦 5 · 📋 360 - 17% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/sylvan-energy/gridpath
 	```
-- [PyPi](https://pypi.org/project/GridPath/) (📥 570 / month · ⏱️ 14.12.2026):
+- [PyPi](https://pypi.org/project/GridPath/) (📥 600 / month · ⏱️ 14.12.2026):
 	```
 	pip install GridPath
 	```
@@ -482,11 +482,11 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/MATPOWER/most
 	```
-- Papers (📚 8247 citations): [10.1109/TPWRS.2010.2051168](https://doi.org/10.1109/TPWRS.2010.2051168), [10.1109/TSG.2013.2281001](https://doi.org/10.1109/TSG.2013.2281001)
+- Papers (📚 8307 citations): [10.1109/TPWRS.2010.2051168](https://doi.org/10.1109/TPWRS.2010.2051168), [10.1109/TSG.2013.2281001](https://doi.org/10.1109/TSG.2013.2281001)
 </details>
 <details><summary><b><a href="https://www.gridlabd.org/">GridLAB-D</a></b> (🥈21 ·  ⭐ 220 · 💤) - Distribution power system simulator. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/gridlab-d/gridlab-d) (👨‍💻 76 · 🔀 140 · 📥 10K · 📋 1.6K - 27% open · ⏱️ 28.05.2025):
+- [GitHub](https://github.com/gridlab-d/gridlab-d) (👨‍💻 76 · 🔀 140 · 📥 11K · 📋 1.6K - 27% open · ⏱️ 28.05.2025):
 
 	```
 	git clone https://github.com/gridlab-d/gridlab-d
@@ -507,12 +507,12 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/ANL-CEEESA/UnitCommitment.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/UnitCommitment) (📥 81 / month):
+- [Julia](https://juliahub.com/ui/Packages/General/UnitCommitment) (📥 83 / month):
 	```
 	import Pkg; Pkg.add("UnitCommitment")
 	```
 </details>
-<details><summary><b><a href="https://www.nlr.gov/reopt/">REopt</a></b> (🥉18 ·  ⭐ 130 · 📉) - Renewable Energy Integration & Optimization. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://www.nlr.gov/reopt/">REopt</a></b> (🥉18 ·  ⭐ 130) - Renewable Energy Integration & Optimization. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/NatLabRockies/REopt_API) (👨‍💻 29 · 🔀 70 · 📥 580 · 📋 96 - 56% open · ⏱️ 02.12.2026):
 
@@ -522,7 +522,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 </details>
 <details><summary><b><a href="https://www.nlr.gov/analysis/reeds/">ReEDS</a></b> (🥉18 ·  ⭐ 43) - Capacity planning and dispatch model. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/ReEDS-Model/ReEDS) (👨‍💻 35 · 🔀 20 · 📋 140 - 69% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/ReEDS-Model/ReEDS) (👨‍💻 35 · 🔀 20 · 📋 150 - 70% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/ReEDS-Model/ReEDS
@@ -535,7 +535,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/CURENT/ams
 	```
-- [PyPi](https://pypi.org/project/ltbams/) (📥 270 / month · ⏱️ 03.05.2026):
+- [PyPi](https://pypi.org/project/ltbams/) (📥 290 / month · ⏱️ 03.05.2026):
 	```
 	pip install ltbams
 	```
@@ -543,7 +543,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	conda install -c conda-forge ltbams
 	```
-- Paper (📚 15 citations): [10.1109/TSTE.2025.3528027](https://doi.org/10.1109/TSTE.2025.3528027)
+- Paper (📚 16 citations): [10.1109/TSTE.2025.3528027](https://doi.org/10.1109/TSTE.2025.3528027)
 </details>
 <details><summary><b><a href="https://github.com/grid-parity-exchange/Prescient">Prescient</a></b> (🥉17 ·  ⭐ 42) - Production cost modeling for power generation and.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
@@ -552,7 +552,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/grid-parity-exchange/Prescient
 	```
-- [PyPi](https://pypi.org/project/gridx-prescient/) (📥 4.7K / month · ⏱️ 29.05.2026):
+- [PyPi](https://pypi.org/project/gridx-prescient/) (📥 4.3K / month · ⏱️ 29.05.2026):
 	```
 	pip install gridx-prescient
 	```
@@ -565,27 +565,27 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	git clone https://github.com/powsybl/powsybl-open-rao
 	```
 </details>
-<details><summary><b><a href="https://github.com/bukhsh/oats">OATS</a></b> (🥉17 ·  ⭐ 29 · 💤) - Optimisation and Analysis Toolbox for Power Systems. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/bukhsh/oats">OATS</a></b> (🥉16 ·  ⭐ 29 · 💤) - Optimisation and Analysis Toolbox for Power Systems. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/bukhsh/oats) (👨‍💻 4 · 🔀 9 · 📦 3 · 📋 79 - 29% open · ⏱️ 11.12.2024):
 
 	```
 	git clone https://github.com/bukhsh/oats
 	```
-- [PyPi](https://pypi.org/project/oatspower/) (📥 170 / month · ⏱️ 28.01.2020):
+- [PyPi](https://pypi.org/project/oatspower/) (📥 120 / month · ⏱️ 28.01.2020):
 	```
 	pip install oatspower
 	```
 - Paper (📚 32 citations): [10.1109/TPWRS.2020.2986081](https://doi.org/10.1109/TPWRS.2020.2986081)
 </details>
-<details><summary><b><a href="https://nlr-distribution-suite.github.io/erad/">ERAD</a></b> (🥉16 ·  ⭐ 27 · 📉) - Toolkit for computing resilience metrics for power.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://nlr-distribution-suite.github.io/erad/">ERAD</a></b> (🥉16 ·  ⭐ 27) - Toolkit for computing resilience metrics for power.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/NLR-Distribution-Suite/erad) (👨‍💻 11 · 🔀 13 · 📦 3 · 📋 3 - 66% open · ⏱️ 04.11.2026):
 
 	```
 	git clone https://github.com/NLR-Distribution-Suite/erad
 	```
-- [PyPi](https://pypi.org/project/NREL-erad/) (📥 140 / month · ⏱️ 04.11.2026):
+- [PyPi](https://pypi.org/project/NREL-erad/) (📥 120 / month · ⏱️ 04.11.2026):
 	```
 	pip install NREL-erad
 	```
@@ -606,17 +606,25 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/ramirocrc/odys
 	```
-- [PyPi](https://pypi.org/project/odys/) (📥 84 / month · ⏱️ 21.10.2026):
+- [PyPi](https://pypi.org/project/odys/) (📥 74 / month · ⏱️ 21.10.2026):
 	```
 	pip install odys
 	```
 </details>
 <details><summary><b><a href="https://www.gridpath.io/">ExaGO</a></b> (🥉14 ·  ⭐ 18) - Large-scale power grid optimization. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/ORNL/ExaGO) (👨‍💻 39 · 🔀 10 · 📋 78 - 33% open · ⏱️ 11.12.2026):
+- [GitHub](https://github.com/ORNL/ExaGO) (👨‍💻 39 · 🔀 10 · 📋 78 - 33% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/ORNL/ExaGO
+	```
+</details>
+<details><summary><b><a href="https://pypsa-distribution.readthedocs.io/en/latest/?badge=latest">PyPSA-Distribution</a></b> (🥉13 ·  ⭐ 31) - Multi-energy model for small scale applications in.. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/pypsa-meets-earth/pypsa-distribution) (👨‍💻 100 · 🔀 16 · 📋 34 - 67% open · ⏱️ 31.12.2026):
+
+	```
+	git clone https://github.com/pypsa-meets-earth/pypsa-distribution
 	```
 </details>
 <details><summary><b><a href="https://github.com/LBNL-ETA/DOPER">DOPER</a></b> (🥉13 ·  ⭐ 26) - Distributed Optimal and Predictive Energy Resources. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
@@ -627,17 +635,9 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	git clone https://github.com/LBNL-ETA/DOPER
 	```
 </details>
-<details><summary><b><a href="https://pypsa-distribution.readthedocs.io/en/latest/?badge=latest">PyPSA-Distribution</a></b> (🥉12 ·  ⭐ 31) - Multi-energy model for small scale applications in.. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://openflux.eu">OpenFlux</a></b> (🥉13) - AC/DC power flow, outage screening and PV curves in Rust,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/rust.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pypsa-meets-earth/pypsa-distribution) (👨‍💻 100 · 🔀 16 · 📋 36 - 72% open · ⏱️ 29.09.2026):
-
-	```
-	git clone https://github.com/pypsa-meets-earth/pypsa-distribution
-	```
-</details>
-<details><summary><b><a href="https://openflux.eu">OpenFlux</a></b> (🥉12 · ➕) - AC/DC power flow, outage screening and PV curves in Rust,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/rust.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/d1ff1cult0/OpenFlux) (📥 460 · 📋 6 - 66% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/d1ff1cult0/OpenFlux) (📥 700 · 📋 7 - 57% open · ⏱️ 27.12.2026):
 
 	```
 	git clone https://github.com/d1ff1cult0/OpenFlux
@@ -708,7 +708,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	git clone https://github.com/ANL-CEEESA/gensas
 	```
 </details>
-<details><summary><b><a href="https://nazeeh111.github.io/research/#gridmargin">GridMargin</a></b> (🥉3 · ➕) - Checks joint renewable, storage and demand flexibility on radial three-.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://nazeeh111.github.io/research/#gridmargin">GridMargin</a></b> (🥉3) - Checks joint renewable, storage and demand flexibility on radial three-.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/nazeeh111/GridMargin) (⏱️ 19.12.2026):
 
@@ -721,7 +721,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 - _No project information available._</details>
 <details><summary>Show 4 hidden projects...</summary>
 
-- <b><a href="https://dss-extensions.org/">AltDSS/DSS C-API</a></b> (🥉16 ·  ⭐ 43 · 🧊) - a plain C interface to OpenDSS. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://dss-extensions.org/">AltDSS/DSS C-API</a></b> (🥉17 ·  ⭐ 45 · 🧊) - a plain C interface to OpenDSS. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code>
 - <b><a href="http://www.msv.ei.tum.de/">hynet</a></b> (🥉12 ·  ⭐ 4 · 🧊) - Optimal power flow framework for hybrid AC/DC power systems. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/ames-market/psst">PSST</a></b> (🥉11 ·  ⭐ 45 · 🧊) - Power System Simulation Toolbox for SCUC and SCED in.. <code><a href="https://tldrlegal.com/search?q=AMES%20License">❗️AMES License</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://www2.econ.iastate.edu/tesfatsi/AMESMarketHome.htm">AMES (V4.0)</a></b> (🥉3 ·  ⭐ 15 · 🧊) - Agent based Modeling of Electricity Systems. <code><a href="http://bit.ly/2KucAZR">❗️GPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/java.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code>
@@ -732,22 +732,22 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://www.scipopt.org/">PySCIPOpt</a></b> (🥇39 ·  ⭐ 1K) - Python interface for SCIP. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://www.scipopt.org/">PySCIPOpt</a></b> (🥇40 ·  ⭐ 1K · 📈) - Python interface for SCIP. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/scipopt/PySCIPOpt) (👨‍💻 93 · 🔀 280 · 📦 560 · 📋 660 - 3% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/scipopt/PySCIPOpt) (👨‍💻 96 · 🔀 290 · 📦 570 · 📋 670 - 3% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/scipopt/PySCIPOpt
 	```
-- [PyPi](https://pypi.org/project/PySCIPOpt/) (📥 690K / month · ⏱️ 11.10.2026):
+- [PyPi](https://pypi.org/project/PySCIPOpt/) (📥 650K / month · ⏱️ 25.12.2026):
 	```
 	pip install PySCIPOpt
 	```
-- [Conda](https://anaconda.org/conda-forge/pyscipopt) (📥 1M · ⏱️ 20.08.2026):
+- [Conda](https://anaconda.org/conda-forge/pyscipopt) (📥 1M · ⏱️ 31.12.2026):
 	```
 	conda install -c conda-forge pyscipopt
 	```
-- Paper (📚 163 citations): [10.1007/978-3-319-42432-3_37](https://doi.org/10.1007/978-3-319-42432-3_37)
+- Paper (📚 165 citations): [10.1007/978-3-319-42432-3_37](https://doi.org/10.1007/978-3-319-42432-3_37)
 </details>
 <details><summary><b><a href="https://www.powsybl.org">PyPowSyBl</a></b> (🥇23 ·  ⭐ 110) - A PowSyBl and Python integration. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/java.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
@@ -768,7 +768,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/ampl/amplpy
 	```
-- [PyPi](https://pypi.org/project/amplpy/) (📥 38K / month · ⏱️ 09.12.2026):
+- [PyPi](https://pypi.org/project/amplpy/) (📥 43K / month · ⏱️ 09.12.2026):
 	```
 	pip install amplpy
 	```
@@ -784,41 +784,41 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/mzy2240/ESA
 	```
-- [PyPi](https://pypi.org/project/esa/) (📥 560 / month · ⏱️ 05.06.2023):
+- [PyPi](https://pypi.org/project/esa/) (📥 570 / month · ⏱️ 05.06.2023):
 	```
 	pip install esa
 	```
 - Paper (📚 34 citations): [10.21105/joss.02289](https://doi.org/10.21105/joss.02289)
 </details>
-<details><summary><b><a href="https://github.com/ieeh-tu-dresden/powerfactory-tools">powerfactory-tools</a></b> (🥈18 ·  ⭐ 63) - Python toolbox for control of DIgSILENT PowerFactory. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/ieeh-tu-dresden/powerfactory-tools">powerfactory-tools</a></b> (🥈18 ·  ⭐ 64) - Python toolbox for control of DIgSILENT PowerFactory. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/ieeh-tu-dresden/powerfactory-tools) (👨‍💻 4 · 🔀 12 · 📥 400 · 📦 2 · 📋 200 - 7% open · ⏱️ 18.08.2026):
+- [GitHub](https://github.com/ieeh-tu-dresden/powerfactory-tools) (👨‍💻 4 · 🔀 13 · 📥 400 · 📦 2 · 📋 210 - 8% open · ⏱️ 18.08.2026):
 
 	```
 	git clone https://github.com/ieeh-tu-dresden/powerfactory-tools
 	```
-- [PyPi](https://pypi.org/project/ieeh-powerfactory-tools/) (📥 190 / month · ⏱️ 07.07.2026):
+- [PyPi](https://pypi.org/project/ieeh-powerfactory-tools/) (📥 180 / month · ⏱️ 07.07.2026):
 	```
 	pip install ieeh-powerfactory-tools
 	```
 - Paper (📚 3 citations): [10.21105/joss.09281](https://doi.org/10.21105/joss.09281)
 </details>
-<details><summary><b><a href="http://cimtool.ucaiug.io/">CIMTool</a></b> (🥈17 ·  ⭐ 83) - CIMugs CIMTool for the CIM. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">❗️LGPL-2.1</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/java.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="http://cimtool.ucaiug.io/">CIMTool</a></b> (🥈17 ·  ⭐ 84) - CIMugs CIMTool for the CIM. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">❗️LGPL-2.1</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/java.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/cimug-org/CIMTool) (👨‍💻 20 · 🔀 13 · 📥 3.8K · 📋 250 - 34% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/cimug-org/CIMTool) (👨‍💻 20 · 🔀 13 · 📥 3.9K · 📋 260 - 38% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/CIMug-org/CIMTool
 	```
 </details>
-<details><summary><b><a href="https://github.com/PauloRadatz/py_dss_interface">py-dss-interface</a></b> (🥈17 ·  ⭐ 51 · 📉) - A package for access to direct dll version of OpenDSS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/PauloRadatz/py_dss_interface">py-dss-interface</a></b> (🥈17 ·  ⭐ 51) - A package for access to direct dll version of OpenDSS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/PauloRadatz/py_dss_interface) (👨‍💻 7 · 🔀 14 · 📥 54 · 📦 41 · 📋 60 - 6% open · ⏱️ 13.08.2026):
 
 	```
 	git clone https://github.com/PauloRadatz/py_dss_interface
 	```
-- [PyPi](https://pypi.org/project/py-dss-interface/) (📥 4.7K / month · ⏱️ 16.02.2026):
+- [PyPi](https://pypi.org/project/py-dss-interface/) (📥 2K / month · ⏱️ 16.02.2026):
 	```
 	pip install py-dss-interface
 	```
@@ -842,19 +842,19 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/NatLabRockies/PyDSS
 	```
-- [PyPi](https://pypi.org/project/pydss/) (📥 97 / month · ⏱️ 17.08.2011):
+- [PyPi](https://pypi.org/project/pydss/) (📥 110 / month · ⏱️ 17.08.2011):
 	```
 	pip install pydss
 	```
 </details>
 <details><summary><b><a href="https://github.com/UGM-EPSLab/matpowercaseframes">matpowercaseframes</a></b> (🥉16 ·  ⭐ 6) - Parse MATPOWER case into pandas DataFrame. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/UGM-EPSLab/matpowercaseframes) (👨‍💻 8 · 🔀 3 · 📦 58 · 📋 14 - 35% open · ⏱️ 29.06.2026):
+- [GitHub](https://github.com/UGM-EPSLab/matpowercaseframes) (👨‍💻 8 · 🔀 3 · 📦 60 · 📋 14 - 35% open · ⏱️ 29.06.2026):
 
 	```
 	git clone https://github.com/UGM-EPSLab/matpowercaseframes
 	```
-- [PyPi](https://pypi.org/project/matpowercaseframes/) (📥 48K / month · ⏱️ 29.06.2026):
+- [PyPi](https://pypi.org/project/matpowercaseframes/) (📥 39K / month · ⏱️ 29.06.2026):
 	```
 	pip install matpowercaseframes
 	```
@@ -866,7 +866,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/yasirroni/matpower-pip
 	```
-- [PyPi](https://pypi.org/project/matpower/) (📥 3K / month · ⏱️ 25.02.2026):
+- [PyPi](https://pypi.org/project/matpower/) (📥 3.3K / month · ⏱️ 25.02.2026):
 	```
 	pip install matpower
 	```
@@ -878,7 +878,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/FraunhIEE-UniKassel-PowSysStability/powfacpy
 	```
-- [PyPi](https://pypi.org/project/powfacpy/) (📥 860 / month · ⏱️ 24.12.2026):
+- [PyPi](https://pypi.org/project/powfacpy/) (📥 930 / month · ⏱️ 24.12.2026):
 	```
 	pip install powfacpy
 	```
@@ -923,27 +923,27 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://www.pandapipes.org/">pandapipes</a></b> (🥇33 ·  ⭐ 250) - Pipeflow Calculation Tool. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://www.pandapipes.org/">pandapipes</a></b> (🥇33 ·  ⭐ 260) - Pipeflow Calculation Tool. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/e2nIEE/pandapipes) (👨‍💻 34 · 🔀 93 · 📦 42 · 📋 200 - 44% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/e2nIEE/pandapipes) (👨‍💻 34 · 🔀 96 · 📦 42 · 📋 200 - 44% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/e2nIEE/pandapipes
 	```
-- [PyPi](https://pypi.org/project/pandapipes/) (📥 30K / month · ⏱️ 21.12.2026):
+- [PyPi](https://pypi.org/project/pandapipes/) (📥 27K / month · ⏱️ 21.12.2026):
 	```
 	pip install pandapipes
 	```
-- Paper (📚 135 citations): [10.3390/su12239899](https://doi.org/10.3390/su12239899)
+- Paper (📚 137 citations): [10.3390/su12239899](https://doi.org/10.3390/su12239899)
 </details>
-<details><summary><b><a href="https://lanl-ansi.github.io/GasModels.jl/latest/">GasModels.jl</a></b> (🥉20 ·  ⭐ 83) - Gas Network Optimization. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://lanl-ansi.github.io/GasModels.jl/latest/">GasModels.jl</a></b> (🥉21 ·  ⭐ 83) - Gas Network Optimization. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/lanl-ansi/GasModels.jl) (👨‍💻 20 · 🔀 25 · 📋 200 - 26% open · ⏱️ 09.12.2026):
 
 	```
 	git clone https://github.com/lanl-ansi/GasModels.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/GasModels) (📥 140 / month):
+- [Julia](https://juliahub.com/ui/Packages/General/GasModels) (📥 190 / month):
 	```
 	import Pkg; Pkg.add("GasModels")
 	```
@@ -960,25 +960,25 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <details><summary><b><a href="https://openmodelica.org">OpenModelica</a></b> (🥇40 ·  ⭐ 1.5K) - Modelica-based environment for modeling and simulation. <code><a href="https://tldrlegal.com/search?q=Modelica%20License%202">❗️Modelica License 2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/modelica.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/c.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/OpenModelica/OpenModelica) (👨‍💻 220 · 🔀 430 · 📥 4.1K · 📋 9.7K - 14% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/OpenModelica/OpenModelica) (👨‍💻 220 · 🔀 430 · 📥 4.6K · 📋 9.7K - 8% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/OpenModelica/OpenModelica
 	```
-- [Docker Hub](https://hub.docker.com/r/openmodelica/openmodelica) (📥 190K · ⭐ 6 · ⏱️ 14.09.2026):
+- [Docker Hub](https://hub.docker.com/r/openmodelica/openmodelica) (📥 200K · ⭐ 6 · ⏱️ 29.12.2026):
 	```
 	docker pull openmodelica/openmodelica
 	```
-- Paper (📚 295 citations): [10.4173/mic.2020.4.1](https://doi.org/10.4173/mic.2020.4.1)
+- Paper (📚 297 citations): [10.4173/mic.2020.4.1](https://doi.org/10.4173/mic.2020.4.1)
 </details>
 <details><summary><b><a href="https://precice.org/">precice</a></b> (🥈32 ·  ⭐ 1K) - Precise Code Interaction Coupling Environment. <code><a href="http://bit.ly/37RvQcA">❗️LGPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/precice/precice) (👨‍💻 82 · 🔀 320 · 📥 60K · 📋 1K - 24% open · ⏱️ 09.12.2026):
+- [GitHub](https://github.com/precice/precice) (👨‍💻 82 · 🔀 320 · 📥 61K · 📋 1K - 24% open · ⏱️ 09.12.2026):
 
 	```
 	git clone https://github.com/precice/precice
 	```
-- [PyPi](https://pypi.org/project/pyprecice/) (📥 3.1K / month · ⏱️ 12.11.2026):
+- [PyPi](https://pypi.org/project/pyprecice/) (📥 3K / month · ⏱️ 12.11.2026):
 	```
 	pip install pyprecice
 	```
@@ -986,11 +986,11 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	conda install -c conda-forge pyprecice
 	```
-- [Docker Hub](https://hub.docker.com/r/precice/precice) (📥 54K · ⏱️ 24.12.2026):
+- [Docker Hub](https://hub.docker.com/r/precice/precice) (📥 55K · ⏱️ 31.12.2026):
 	```
 	docker pull precice/precice
 	```
-- Paper (📚 262 citations): [10.12688/openreseurope.14445.2](https://doi.org/10.12688/openreseurope.14445.2)
+- Paper (📚 266 citations): [10.12688/openreseurope.14445.2](https://doi.org/10.12688/openreseurope.14445.2)
 </details>
 <details><summary><b><a href="https://helics.org/tools/">HELICS</a></b> (🥈32 ·  ⭐ 190) - Co-simulation framework. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
@@ -999,7 +999,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/GMLC-TDC/HELICS
 	```
-- [PyPi](https://pypi.org/project/helics/) (📥 9.4K / month · ⏱️ 28.02.2025):
+- [PyPi](https://pypi.org/project/helics/) (📥 9.3K / month · ⏱️ 28.02.2025):
 	```
 	pip install helics
 	```
@@ -1007,20 +1007,20 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	conda install -c conda-forge helics
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/HELICS) (📥 2 / month):
+- [Julia](https://juliahub.com/ui/Packages/General/HELICS) (📥 3 / month):
 	```
 	import Pkg; Pkg.add("HELICS")
 	```
-- Paper (📚 137 citations): [10.1109/ACCESS.2024.3363615](https://doi.org/10.1109/ACCESS.2024.3363615)
+- Paper (📚 140 citations): [10.1109/ACCESS.2024.3363615](https://doi.org/10.1109/ACCESS.2024.3363615)
 </details>
 <details><summary><b><a href="https://github.com/pnnl/tesp">TESP</a></b> (🥉20 ·  ⭐ 49) - Transactive Energy Simulation Platform. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pnnl/tesp) (👨‍💻 27 · 🔀 42 · 📥 540 · 📦 3 · 📋 150 - 30% open · ⏱️ 16.09.2026):
+- [GitHub](https://github.com/pnnl/tesp) (👨‍💻 27 · 🔀 42 · 📥 550 · 📦 3 · 📋 150 - 30% open · ⏱️ 16.09.2026):
 
 	```
 	git clone https://github.com/pnnl/tesp
 	```
-- [PyPi](https://pypi.org/project/tesp_support/) (📥 160 / month · ⏱️ 11.09.2026):
+- [PyPi](https://pypi.org/project/tesp_support/) (📥 150 / month · ⏱️ 11.09.2026):
 	```
 	pip install tesp_support
 	```
@@ -1036,14 +1036,14 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://www.cvxpy.org">CVXPY</a></b> (🥇50 ·  ⭐ 6.4K) - Convex optimization modeling language. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://www.cvxpy.org">CVXPY</a></b> (🥇50 ·  ⭐ 6.5K) - Convex optimization modeling language. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/cvxpy/cvxpy) (👨‍💻 300 · 🔀 1.3K · 📥 1.2K · 📦 20K · 📋 1.8K - 14% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/cvxpy/cvxpy) (👨‍💻 300 · 🔀 1.3K · 📥 1.2K · 📦 20K · 📋 1.9K - 15% open · ⏱️ 26.12.2026):
 
 	```
 	git clone https://github.com/cvxpy/cvxpy
 	```
-- [PyPi](https://pypi.org/project/cvxpy/) (📥 4.6M / month · ⏱️ 20.12.2026):
+- [PyPi](https://pypi.org/project/cvxpy/) (📥 4.3M / month · ⏱️ 20.12.2026):
 	```
 	pip install cvxpy
 	```
@@ -1051,7 +1051,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	conda install -c conda-forge cvxpy
 	```
-- Paper (📚 1117 citations): [10.1080/23307706.2017.1397554](https://doi.org/10.1080/23307706.2017.1397554)
+- Paper (📚 1126 citations): [10.1080/23307706.2017.1397554](https://doi.org/10.1080/23307706.2017.1397554)
 </details>
 <details><summary><b><a href="https://www.pyomo.org">Pyomo</a></b> (🥈49 ·  ⭐ 2.6K) - Python-based Optimization Modeling Language. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
@@ -1060,7 +1060,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/Pyomo/pyomo
 	```
-- [PyPi](https://pypi.org/project/Pyomo/) (📥 1.5M / month · ⏱️ 20.11.2026):
+- [PyPi](https://pypi.org/project/Pyomo/) (📥 1.4M / month · ⏱️ 20.11.2026):
 	```
 	pip install Pyomo
 	```
@@ -1068,7 +1068,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	conda install -c conda-forge pyomo
 	```
-- Paper (📚 975 citations): [10.1007/978-3-030-68928-5](https://doi.org/10.1007/978-3-030-68928-5)
+- Paper (📚 977 citations): [10.1007/978-3-030-68928-5](https://doi.org/10.1007/978-3-030-68928-5)
 </details>
 <details><summary><b><a href="https://jump.dev">JuMP</a></b> (🥈41 ·  ⭐ 2.5K) - Julia-based Optimization Modeling Language. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
@@ -1077,37 +1077,37 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/jump-dev/JuMP.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/JuMP) (📥 71K / month):
+- [Julia](https://juliahub.com/ui/Packages/General/JuMP) (📥 75K / month):
 	```
 	import Pkg; Pkg.add("JuMP")
 	```
-- Paper (📚 709 citations): [10.1007/s12532-023-00239-3](https://doi.org/10.1007/s12532-023-00239-3)
+- Paper (📚 715 citations): [10.1007/s12532-023-00239-3](https://doi.org/10.1007/s12532-023-00239-3)
 </details>
-<details><summary><b><a href="https://github.com/madsuite-org/ExaModels.jl">ExaModels</a></b> (🥉28 ·  ⭐ 91) - An algebraic modeling and automatic differentiation tool.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/XiongPengNUS/rsome">RSOME</a></b> (🥉28 ·  ⭐ 350 · 📈) - Robust Stochastic Optimization Made Easy. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/madsuite-org/ExaModels.jl) (👨‍💻 17 · 🔀 14 · 📋 73 - 23% open · ⏱️ 23.12.2026):
-
-	```
-	git clone https://github.com/exanauts/ExaModels.jl
-	```
-- [Julia](https://juliahub.com/ui/Packages/General/ExaModels) (📥 1.1K / month):
-	```
-	import Pkg; Pkg.add("ExaModels")
-	```
-- Paper (📚 102 citations): [10.1016/j.epsr.2024.110651](https://doi.org/10.1016/j.epsr.2024.110651)
-</details>
-<details><summary><b><a href="https://github.com/XiongPengNUS/rsome">RSOME</a></b> (🥉26 ·  ⭐ 350 · 📈) - Robust Stochastic Optimization Made Easy. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/XiongPengNUS/rsome) (👨‍💻 3 · 🔀 62 · 📦 25 · 📋 47 - 19% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/XiongPengNUS/rsome) (👨‍💻 3 · 🔀 62 · 📦 25 · 📋 47 - 19% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/XiongPengNUS/rsome
 	```
-- [PyPi](https://pypi.org/project/rsome/) (📥 980 / month · ⏱️ 23.12.2026):
+- [PyPi](https://pypi.org/project/rsome/) (📥 1.2K / month · ⏱️ 31.12.2026):
 	```
 	pip install rsome
 	```
-- Papers (📚 292 citations): [10.1287/ijoc.2023.1291](https://doi.org/10.1287/ijoc.2023.1291), [10.1287/mnsc.2020.3603](https://doi.org/10.1287/mnsc.2020.3603)
+- Papers (📚 294 citations): [10.1287/ijoc.2023.1291](https://doi.org/10.1287/ijoc.2023.1291), [10.1287/mnsc.2020.3603](https://doi.org/10.1287/mnsc.2020.3603)
+</details>
+<details><summary><b><a href="https://github.com/madsuite-org/ExaModels.jl">ExaModels</a></b> (🥉28 ·  ⭐ 91) - An algebraic modeling and automatic differentiation tool.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/madsuite-org/ExaModels.jl) (👨‍💻 17 · 🔀 14 · 📋 74 - 24% open · ⏱️ 23.12.2026):
+
+	```
+	git clone https://github.com/exanauts/ExaModels.jl
+	```
+- [Julia](https://juliahub.com/ui/Packages/General/ExaModels) (📥 1.3K / month):
+	```
+	import Pkg; Pkg.add("ExaModels")
+	```
+- Paper (📚 103 citations): [10.1016/j.epsr.2024.110651](https://doi.org/10.1016/j.epsr.2024.110651)
 </details>
 <details><summary><b><a href="https://metab0t.github.io/PyOptInterface/">PyOptInterface</a></b> (🥉23 ·  ⭐ 320) - Efficient modeling interface for optimization in.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code></summary>
 
@@ -1116,7 +1116,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/metab0t/PyOptInterface
 	```
-- [PyPi](https://pypi.org/project/pyoptinterface/) (📥 5K / month · ⏱️ 27.03.2026):
+- [PyPi](https://pypi.org/project/pyoptinterface/) (📥 4K / month · ⏱️ 27.03.2026):
 	```
 	pip install pyoptinterface
 	```
@@ -1140,35 +1140,35 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://highs.dev/">HiGHS</a></b> (🥇52 ·  ⭐ 2K · 📈) - Large-scale Sparse Linear Problem Optimizer. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/c.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://highs.dev/">HiGHS</a></b> (🥇52 ·  ⭐ 2K) - Large-scale Sparse Linear Problem Optimizer. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/c.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/ERGO-Code/HiGHS) (👨‍💻 140 · 🔀 420 · 📥 290K · 📋 1.6K - 12% open · ⏱️ 02.12.2026):
+- [GitHub](https://github.com/ERGO-Code/HiGHS) (👨‍💻 140 · 🔀 420 · 📥 310K · 📋 1.6K - 13% open · ⏱️ 02.12.2026):
 
 	```
 	git clone https://github.com/ERGO-Code/HiGHS
 	```
-- [PyPi](https://pypi.org/project/highspy/) (📥 7.6M / month · ⏱️ 02.12.2026):
+- [PyPi](https://pypi.org/project/highspy/) (📥 7.1M / month · ⏱️ 02.12.2026):
 	```
 	pip install highspy
 	```
-- [Conda](https://anaconda.org/conda-forge/highs) (📥 190K · ⏱️ 03.12.2026):
+- [Conda](https://anaconda.org/conda-forge/highs) (📥 200K · ⏱️ 03.12.2026):
 	```
 	conda install -c conda-forge highs
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/HiGHS) (📥 37K / month):
+- [Julia](https://juliahub.com/ui/Packages/General/HiGHS) (📥 40K / month):
 	```
 	import Pkg; Pkg.add("HiGHS")
 	```
-- Paper (📚 1374 citations): [10.1007/s12532-017-0130-5](https://doi.org/10.1007/s12532-017-0130-5)
+- Paper (📚 1471 citations): [10.1007/s12532-017-0130-5](https://doi.org/10.1007/s12532-017-0130-5)
 </details>
-<details><summary><b><a href="https://osqp.org">OSQP</a></b> (🥇45 ·  ⭐ 2.3K · 💤) - Operator Splitting QP Solver. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/c.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://osqp.org">OSQP</a></b> (🥇45 ·  ⭐ 2.2K · 💤) - Operator Splitting QP Solver. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/c.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/osqp/osqp) (👨‍💻 36 · 🔀 430 · 📥 260K · 📋 430 - 34% open · ⏱️ 10.11.2025):
+- [GitHub](https://github.com/osqp/osqp) (👨‍💻 36 · 🔀 430 · 📥 260K · 📋 430 - 35% open · ⏱️ 10.11.2025):
 
 	```
 	git clone https://github.com/osqp/osqp
 	```
-- [PyPi](https://pypi.org/project/osqp/) (📥 5.8M / month · ⏱️ 12.06.2026):
+- [PyPi](https://pypi.org/project/osqp/) (📥 5.4M / month · ⏱️ 12.06.2026):
 	```
 	pip install osqp
 	```
@@ -1176,36 +1176,36 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	conda install -c conda-forge osqp
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/OSQP) (📥 3.8K / month):
+- [Julia](https://juliahub.com/ui/Packages/General/OSQP) (📥 4.2K / month):
 	```
 	import Pkg; Pkg.add("OSQP")
 	```
-- Paper (📚 1985 citations): [10.1007/s12532-020-00179-2](https://doi.org/10.1007/s12532-020-00179-2)
+- Paper (📚 2005 citations): [10.1007/s12532-020-00179-2](https://doi.org/10.1007/s12532-020-00179-2)
 </details>
 <details><summary><b><a href="https://www.cvxgrp.org/scs/">SCS</a></b> (🥇45 ·  ⭐ 640) - Splitting Conic Solver. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/c.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/cvxgrp/scs) (👨‍💻 36 · 🔀 140 · 📋 220 - 2% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/cvxgrp/scs) (👨‍💻 37 · 🔀 140 · 📋 220 - 2% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/cvxgrp/scs
 	```
-- [PyPi](https://pypi.org/project/scs/) (📥 4.7M / month · ⏱️ 17.12.2026):
+- [PyPi](https://pypi.org/project/scs/) (📥 4.4M / month · ⏱️ 17.12.2026):
 	```
 	pip install scs
 	```
-- [Conda](https://anaconda.org/conda-forge/scs) (📥 2.2M · ⏱️ 18.12.2026):
+- [Conda](https://anaconda.org/conda-forge/scs) (📥 2.3M · ⏱️ 18.12.2026):
 	```
 	conda install -c conda-forge scs
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/SCS) (📥 8.1K / month):
+- [Julia](https://juliahub.com/ui/Packages/General/SCS) (📥 9.6K / month):
 	```
 	import Pkg; Pkg.add("SCS")
 	```
-- Paper (📚 1088 citations): [10.1007/s10957-016-0892-3](https://doi.org/10.1007/s10957-016-0892-3)
+- Paper (📚 1102 citations): [10.1007/s10957-016-0892-3](https://doi.org/10.1007/s10957-016-0892-3)
 </details>
-<details><summary><b><a href="https://developers.google.com/optimization/">OR-Tools</a></b> (🥈40 ·  ⭐ 15K) - Google Optimization Tools. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://developers.google.com/optimization/">OR-Tools</a></b> (🥈40 ·  ⭐ 17K) - Google Optimization Tools. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/google/or-tools) (👨‍💻 240 · 🔀 2.6K · 📥 690K · 📦 390 · 📋 3.4K - 3% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/google/or-tools) (👨‍💻 240 · 🔀 2.8K · 📥 700K · 📦 400 · 📋 3.5K - 3% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/google/or-tools
@@ -1221,46 +1221,46 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 </details>
 <details><summary><b><a href="https://www.coin-or.org/">Ipopt</a></b> (🥈35 ·  ⭐ 1.8K) - COIN-OR Interior Point Optimizer. <code><a href="http://bit.ly/2M0xmjV">EPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/coin-or/Ipopt) (👨‍💻 40 · 🔀 320 · 📥 43K · 📋 670 - 7% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/coin-or/Ipopt) (👨‍💻 40 · 🔀 320 · 📥 44K · 📋 670 - 7% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/coin-or/Ipopt
 	```
-- [PyPi](https://pypi.org/project/ipopt/) (📥 2.9K / month · ⏱️ 07.04.2021):
+- [PyPi](https://pypi.org/project/ipopt/) (📥 2.7K / month · ⏱️ 07.04.2021):
 	```
 	pip install ipopt
 	```
-- [Conda](https://anaconda.org/conda-forge/ipopt) (📥 3.6M · ⏱️ 27.08.2026):
+- [Conda](https://anaconda.org/conda-forge/ipopt) (📥 3.7M · ⏱️ 27.08.2026):
 	```
 	conda install -c conda-forge ipopt
 	```
-- Paper (📚 12232 citations): [10.1007/s10107-004-0559-y](https://doi.org/10.1007/s10107-004-0559-y)
+- Paper (📚 12287 citations): [10.1007/s10107-004-0559-y](https://doi.org/10.1007/s10107-004-0559-y)
 </details>
-<details><summary><b><a href="https://predict-epfl.github.io/piqp/">PIQP</a></b> (🥈33 ·  ⭐ 170 · 📈) - Proximal Interior Point Quadratic Programming solver. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://predict-epfl.github.io/piqp/">PIQP</a></b> (🥈33 ·  ⭐ 170) - Proximal Interior Point Quadratic Programming solver. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/PREDICT-EPFL/piqp) (👨‍💻 12 · 🔀 26 · 📥 2K · 📦 58 · 📋 27 - 22% open · ⏱️ 20.12.2026):
+- [GitHub](https://github.com/PREDICT-EPFL/piqp) (👨‍💻 12 · 🔀 28 · 📥 2K · 📦 61 · 📋 29 - 27% open · ⏱️ 20.12.2026):
 
 	```
 	git clone https://github.com/PREDICT-EPFL/piqp
 	```
-- [PyPi](https://pypi.org/project/piqp/) (📥 180K / month · ⏱️ 16.12.2026):
+- [PyPi](https://pypi.org/project/piqp/) (📥 160K / month · ⏱️ 16.12.2026):
 	```
 	pip install piqp
 	```
-- [Conda](https://anaconda.org/conda-forge/piqp) (📥 410K · ⏱️ 16.12.2026):
+- [Conda](https://anaconda.org/conda-forge/piqp) (📥 420K · ⏱️ 16.12.2026):
 	```
 	conda install -c conda-forge piqp
 	```
-- Paper (📚 68 citations): [10.1109/CDC49753.2023.10383915](https://doi.org/10.1109/CDC49753.2023.10383915)
+- Paper (📚 69 citations): [10.1109/CDC49753.2023.10383915](https://doi.org/10.1109/CDC49753.2023.10383915)
 </details>
-<details><summary><b><a href="https://xopt.xopt.org/">Xopt</a></b> (🥉30 ·  ⭐ 97) - Flexible high-level optimization in Python. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://xopt.xopt.org/">Xopt</a></b> (🥉30 ·  ⭐ 98) - Flexible high-level optimization in Python. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/xopt-org/Xopt) (👨‍💻 30 · 🔀 41 · 📦 36 · 📋 110 - 24% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/xopt-org/Xopt
 	```
-- [PyPi](https://pypi.org/project/xopt/) (📥 4.2K / month · ⏱️ 09.11.2026):
+- [PyPi](https://pypi.org/project/xopt/) (📥 4.3K / month · ⏱️ 09.11.2026):
 	```
 	pip install xopt
 	```
@@ -1268,11 +1268,11 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	conda install -c conda-forge xopt
 	```
-- Paper (📚 35 citations): [10.18429/JACoW-IPAC2023-THPL164](https://doi.org/10.18429/JACoW-IPAC2023-THPL164)
+- Paper (📚 36 citations): [10.18429/JACoW-IPAC2023-THPL164](https://doi.org/10.18429/JACoW-IPAC2023-THPL164)
 </details>
 <details><summary><b><a href="https://cvxopt.org/">CVXOPT</a></b> (🥉28 ·  ⭐ 1K) - Python Software for Convex Optimization. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/c.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/cvxopt/cvxopt) (👨‍💻 10 · 🔀 230 · 📦 15K · 📋 220 - 29% open · ⏱️ 02.03.2026):
+- [GitHub](https://github.com/cvxopt/cvxopt) (👨‍💻 10 · 🔀 230 · 📦 15K · 📋 220 - 30% open · ⏱️ 02.03.2026):
 
 	```
 	git clone https://github.com/cvxopt/cvxopt
@@ -1288,12 +1288,12 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 </details>
 <details><summary><b><a href="https://github.com/madsuite-org/MadNLP.jl">MadNLP</a></b> (🥉27 ·  ⭐ 260) - A solver for nonlinear programming with GPU support. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/madsuite-org/MadNLP.jl) (👨‍💻 24 · 🔀 36 · 📋 180 - 32% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/madsuite-org/MadNLP.jl) (👨‍💻 24 · 🔀 36 · 📋 180 - 34% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/MadNLP/MadNLP.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/MadNLP) (📥 2.9K / month):
+- [Julia](https://juliahub.com/ui/Packages/General/MadNLP) (📥 3K / month):
 	```
 	import Pkg; Pkg.add("MadNLP")
 	```
@@ -1301,7 +1301,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 </details>
 <details><summary><b><a href="https://www.coin-or.org/">CBC</a></b> (🥉26 ·  ⭐ 1K) - COIN-OR Branch-and-Cut solver. <code><a href="http://bit.ly/2M0xmjV">EPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/coin-or/Cbc) (👨‍💻 40 · 🔀 150 · 📥 380K · 📋 580 - 2% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/coin-or/Cbc) (👨‍💻 41 · 🔀 150 · 📥 380K · 📋 590 - 3% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/coin-or/Cbc
@@ -1313,16 +1313,16 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 </details>
 <details><summary><b><a href="https://github.com/oxfordcontrol/Clarabel.rs">Clarabel.rs</a></b> (🥉26 ·  ⭐ 650) - Interior-point solver for convex conic optimisation.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/rust.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/oxfordcontrol/Clarabel.rs) (👨‍💻 12 · 🔀 65 · 📦 150 · 📋 110 - 54% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/oxfordcontrol/Clarabel.rs) (👨‍💻 12 · 🔀 67 · 📦 160 · 📋 110 - 54% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/oxfordcontrol/Clarabel.rs
 	```
-- [PyPi](https://pypi.org/project/clarabel/) (📥 4.9M / month · ⏱️ 11.06.2025):
+- [PyPi](https://pypi.org/project/clarabel/) (📥 4.7M / month · ⏱️ 11.06.2025):
 	```
 	pip install clarabel
 	```
-- [Conda](https://anaconda.org/conda-forge/clarabel) (📥 620K · ⏱️ 22.11.2026):
+- [Conda](https://anaconda.org/conda-forge/clarabel) (📥 630K · ⏱️ 22.11.2026):
 	```
 	conda install -c conda-forge clarabel
 	```
@@ -1335,7 +1335,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/ds4dm/Tulip.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/Tulip) (📥 710 / month):
+- [Julia](https://juliahub.com/ui/Packages/General/Tulip) (📥 830 / month):
 	```
 	import Pkg; Pkg.add("Tulip")
 	```
@@ -1343,12 +1343,12 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 </details>
 <details><summary><b><a href="https://www.coin-or.org/">Clp</a></b> (🥉23 ·  ⭐ 500) - COIN-OR Linear Programming Solver. <code><a href="http://bit.ly/2M0xmjV">EPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/coin-or/Clp) (👨‍💻 31 · 🔀 100 · 📥 28K · 📋 230 - 7% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/coin-or/Clp) (👨‍💻 32 · 🔀 100 · 📥 29K · 📋 230 - 7% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/coin-or/Clp
 	```
-- [Conda](https://anaconda.org/conda-forge/coin-or-clp) (📥 2.3M · ⏱️ 11.05.2026):
+- [Conda](https://anaconda.org/conda-forge/coin-or-clp) (📥 2.3M · ⏱️ 29.12.2026):
 	```
 	conda install -c conda-forge coin-or-clp
 	```
@@ -1360,24 +1360,24 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/oxfordcontrol/Clarabel.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/Clarabel) (📥 4.6K / month):
+- [Julia](https://juliahub.com/ui/Packages/General/Clarabel) (📥 5K / month):
 	```
 	import Pkg; Pkg.add("Clarabel")
 	```
 - Paper: [arXiv:2405.12762](https://arxiv.org/abs/2405.12762)
 </details>
-<details><summary><b><a href="https://github.com/kvxopt/kvxopt">KVXOPT</a></b> (🥉13 ·  ⭐ 14) - CVXOPT with additional SuiteSparse wrappers. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/c.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/kvxopt/kvxopt">KVXOPT</a></b> (🥉15 ·  ⭐ 14 · 📈) - CVXOPT with additional SuiteSparse wrappers. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/c.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/kvxopt/kvxopt) (👨‍💻 16 · 🔀 1 · 📥 420 · 📦 38 · 📋 10 - 30% open · ⏱️ 29.10.2026):
+- [GitHub](https://github.com/kvxopt/kvxopt) (👨‍💻 17 · 🔀 1 · 📥 430 · 📦 38 · 📋 8 - 12% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/kvxopt/kvxopt
 	```
-- [PyPi](https://pypi.org/project/kvxopt/) (📥 23K / month · ⏱️ 29.10.2026):
+- [PyPi](https://pypi.org/project/kvxopt/) (📥 25K / month · ⏱️ 30.12.2026):
 	```
 	pip install kvxopt
 	```
-- [Conda](https://anaconda.org/conda-forge/kvxopt) (📥 540K · ⏱️ 29.10.2026):
+- [Conda](https://anaconda.org/conda-forge/kvxopt) (📥 550K · ⏱️ 30.12.2026):
 	```
 	conda install -c conda-forge kvxopt
 	```
@@ -1394,12 +1394,12 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <details><summary><b><a href="https://l2rpn.chalearn.org/">Grid2Op</a></b> (🥇26 ·  ⭐ 500) - Modeling sequential decision making in power systems. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Grid2op/grid2op) (👨‍💻 44 · 🔀 170 · 📥 13 · 📋 420 - 16% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/Grid2op/grid2op) (👨‍💻 44 · 🔀 170 · 📥 15 · 📋 420 - 16% open · ⏱️ 16.12.2026):
 
 	```
 	git clone https://github.com/Grid2op/grid2op
 	```
-- [PyPi](https://pypi.org/project/Grid2Op/) (📥 35K / month · ⏱️ 16.12.2026):
+- [PyPi](https://pypi.org/project/Grid2Op/) (📥 37K / month · ⏱️ 16.12.2026):
 	```
 	pip install Grid2Op
 	```
@@ -1444,7 +1444,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/Sienna-Platform/PowerGraphics.jl
 	```
-- [Julia](https://juliahub.com/ui/Packages/General/PowerGraphics) (📥 44 / month):
+- [Julia](https://juliahub.com/ui/Packages/General/PowerGraphics) (📥 40 / month):
 	```
 	import Pkg; Pkg.add("PowerGraphics")
 	```
@@ -1456,7 +1456,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/CURENT/agvis
 	```
-- [PyPi](https://pypi.org/project/agvis/) (📥 140 / month · ⏱️ 07.06.2024):
+- [PyPi](https://pypi.org/project/agvis/) (📥 110 / month · ⏱️ 07.06.2024):
 	```
 	pip install agvis
 	```
@@ -1508,12 +1508,12 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <details><summary><b><a href="https://simbench.de/en/">SimBench</a></b> (🥇21 ·  ⭐ 160) - Benchmark dataset of German LV/MV/HV grids including.. <code><a href="https://tldrlegal.com/search?q=odbl-1.0">❗️odbl-1.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/e2nIEE/simbench) (👨‍💻 7 · 🔀 43 · 📦 54 · 📋 41 - 19% open · ⏱️ 22.09.2026):
+- [GitHub](https://github.com/e2nIEE/simbench) (👨‍💻 7 · 🔀 44 · 📦 55 · 📋 41 - 19% open · ⏱️ 22.09.2026):
 
 	```
 	git clone https://github.com/e2nIEE/simbench
 	```
-- [PyPi](https://pypi.org/project/simbench/) (📥 13K / month · ⏱️ 22.09.2026):
+- [PyPi](https://pypi.org/project/simbench/) (📥 14K / month · ⏱️ 22.09.2026):
 	```
 	pip install simbench
 	```
@@ -1538,7 +1538,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	git clone https://github.com/CRESYM/colib0.github.io
 	```
 </details>
-<details><summary><b><a href="https://github.com/LSU-RAISE-LAB/DPLib">DPLib</a></b> (🥉4 ·  ⭐ 14) - MATLAB-based distributed benchmark library and.. <code><a href="https://tldrlegal.com/search?q=Academic%20and%20Research%20Use%20Only">❗️Academic and Research Use Only</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/LSU-RAISE-LAB/DPLib">DPLib</a></b> (🥉4 ·  ⭐ 15) - MATLAB-based distributed benchmark library and.. <code><a href="https://tldrlegal.com/search?q=Academic%20and%20Research%20Use%20Only">❗️Academic and Research Use Only</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/LSU-RAISE-LAB/DPLib) (👨‍💻 2 · 🔀 4 · ⏱️ 20.10.2026):
 
@@ -1555,7 +1555,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <details><summary>Show 1 hidden projects...</summary>
 
-- <b><a href="https://pypi.org/project/GSEIM/">GSEIM</a></b> (🥇2 · 🧊) - Simulation of electrical circuits. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://pypi.org/project/GSEIM/">GSEIM</a></b> (🥇3 · 🧊) - Simulation of electrical circuits. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/cpp.ico" style="display:inline;" width="13" height="13"></code>
 </details>
 <br>
 
@@ -1563,14 +1563,14 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://pypsa.org">Atlite</a></b> (🥇33 ·  ⭐ 420) - Calculating Renewable Power Potentials. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://pypsa.org">Atlite</a></b> (🥇33 ·  ⭐ 430) - Calculating Renewable Power Potentials. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/PyPSA/atlite) (👨‍💻 57 · 🔀 140 · 📦 120 · 📋 180 - 32% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/PyPSA/atlite) (👨‍💻 57 · 🔀 140 · 📦 120 · 📋 190 - 33% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/PyPSA/atlite
 	```
-- [PyPi](https://pypi.org/project/atlite/) (📥 11K / month · ⏱️ 26.11.2026):
+- [PyPi](https://pypi.org/project/atlite/) (📥 9.3K / month · ⏱️ 26.11.2026):
 	```
 	pip install atlite
 	```
@@ -1578,7 +1578,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	conda install -c conda-forge atlite
 	```
-- Paper (📚 230 citations): [10.21105/joss.03294](https://doi.org/10.21105/joss.03294)
+- Paper (📚 231 citations): [10.21105/joss.03294](https://doi.org/10.21105/joss.03294)
 </details>
 <details><summary><b><a href="https://pypsa.org">powerplantmatching</a></b> (🥇33 ·  ⭐ 240) - Tools to combine multiple power plant databases. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
@@ -1587,7 +1587,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/PyPSA/powerplantmatching
 	```
-- [PyPi](https://pypi.org/project/powerplantmatching/) (📥 8.8K / month · ⏱️ 07.10.2026):
+- [PyPi](https://pypi.org/project/powerplantmatching/) (📥 8.7K / month · ⏱️ 07.10.2026):
 	```
 	pip install powerplantmatching
 	```
@@ -1599,16 +1599,16 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 </details>
 <details><summary><b><a href="https://www.gridstatus.io">GridStatus</a></b> (🥈26 ·  ⭐ 460) - Extract data from ISOs and other sources. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/gridstatus/gridstatus) (👨‍💻 52 · 🔀 94 · 📦 34 · 📋 160 - 30% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/gridstatus/gridstatus) (👨‍💻 53 · 🔀 96 · 📦 34 · 📋 160 - 29% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/gridstatus/gridstatus
 	```
-- [PyPi](https://pypi.org/project/gridstatus/) (📥 69K / month · ⏱️ 23.10.2026):
+- [PyPi](https://pypi.org/project/gridstatus/) (📥 64K / month · ⏱️ 31.12.2026):
 	```
 	pip install gridstatus
 	```
-- [Conda](https://anaconda.org/services/gridstatus) (📥 62 · ⏱️ 25.03.2025):
+- [Conda](https://anaconda.org/services/gridstatus) (📥 63 · ⏱️ 25.03.2025):
 	```
 	conda install -c services gridstatus
 	```
@@ -1620,7 +1620,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/PowerGenome/PowerGenome
 	```
-- [PyPi](https://pypi.org/project/PowerGenome/) (📥 260 / month · ⏱️ 16.12.2026):
+- [PyPi](https://pypi.org/project/PowerGenome/) (📥 270 / month · ⏱️ 16.12.2026):
 	```
 	pip install PowerGenome
 	```
@@ -1629,14 +1629,14 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	conda install -c conda-forge powergenome
 	```
 </details>
-<details><summary><b><a href="https://sogno.energy/cimpy/">CIMpy</a></b> (🥈19 ·  ⭐ 79 · 💤) - CIM files to the XML/RDF format. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://sogno.energy/cimpy/">CIMpy</a></b> (🥈19 ·  ⭐ 80 · 💤) - CIM files to the XML/RDF format. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/non-profit2.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/sogno-platform/cimpy) (👨‍💻 11 · 🔀 26 · 📦 17 · 📋 17 - 29% open · ⏱️ 23.02.2025):
 
 	```
 	git clone https://github.com/sogno-platform/cimpy
 	```
-- [PyPi](https://pypi.org/project/cimpy/) (📥 750 / month · ⏱️ 20.06.2024):
+- [PyPi](https://pypi.org/project/cimpy/) (📥 740 / month · ⏱️ 20.06.2024):
 	```
 	pip install cimpy
 	```
@@ -1644,20 +1644,20 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 </details>
 <details><summary><b><a href="https://dsgrid.github.io/dsgrid/">dsgrid</a></b> (🥉16 ·  ⭐ 33) - Demand-side grid projects, datasets and queries. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/rust.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/lab.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/dsgrid/dsgrid) (👨‍💻 8 · 🔀 7 · 📦 1 · 📋 160 - 45% open · ⏱️ 30.10.2026):
+- [GitHub](https://github.com/dsgrid/dsgrid) (👨‍💻 8 · 🔀 8 · 📦 1 · 📋 160 - 45% open · ⏱️ 30.10.2026):
 
 	```
 	git clone https://github.com/dsgrid/dsgrid
 	```
 </details>
-<details><summary><b><a href="https://www.energydatamodel.org/">EnergyDataModel</a></b> (🥉13 ·  ⭐ 100) - Represent energy systems as Python data classes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://www.energydatamodel.org/">EnergyDataModel</a></b> (🥉15 ·  ⭐ 100 · 📈) - Represent energy systems as Python data classes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/for-profit.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/rebase-energy/energydatamodel) (👨‍💻 5 · 🔀 10 · 📋 3 - 66% open · ⏱️ 28.08.2026):
+- [GitHub](https://github.com/rebase-energy/energydatamodel) (👨‍💻 7 · 🔀 10 · 📋 3 - 66% open · ⏱️ 26.12.2026):
 
 	```
 	git clone https://github.com/rebase-energy/EnergyDataModel
 	```
-- [PyPi](https://pypi.org/project/energydatamodel/) (📥 2.1K / month · ⏱️ 28.08.2026):
+- [PyPi](https://pypi.org/project/energydatamodel/) (📥 1.9K / month · ⏱️ 26.12.2026):
 	```
 	pip install energydatamodel
 	```
@@ -1674,18 +1674,6 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	import Pkg; Pkg.add("PowerSystemsInvestmentsPortfolios")
 	```
 </details>
-<details><summary><b><a href="https://github.com/cuihantao/PowerfulCases">PowerfulCases</a></b> (🥉9 ·  ⭐ 5) - Test case data management for power systems simulation. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/cuihantao/PowerfulCases) (⏱️ 15.11.2026):
-
-	```
-	git clone https://github.com/cuihantao/PowerfulCases
-	```
-- [PyPi](https://pypi.org/project/powerfulcases/) (📥 78 / month · ⏱️ 15.11.2026):
-	```
-	pip install powerfulcases
-	```
-</details>
 <details><summary><b><a href="http://cui.eecps.com/PowerDynData.jl/">PowerDynData.jl</a></b> (🥉9 ·  ⭐ 5) - Julia package for parsing PSS/E DYR dynamic data files. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/cuihantao/PowerDynData.jl) (👨‍💻 4 · 🔀 2 · 📋 4 - 75% open · ⏱️ 01.11.2026):
@@ -1696,6 +1684,18 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 - [Julia](https://juliahub.com/ui/Packages/General/PowerDynData):
 	```
 	import Pkg; Pkg.add("PowerDynData")
+	```
+</details>
+<details><summary><b><a href="https://github.com/cuihantao/PowerfulCases">PowerfulCases</a></b> (🥉8 ·  ⭐ 5 · 📉) - Test case data management for power systems simulation. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/julia.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/cuihantao/PowerfulCases) (⏱️ 15.11.2026):
+
+	```
+	git clone https://github.com/cuihantao/PowerfulCases
+	```
+- [PyPi](https://pypi.org/project/powerfulcases/) (📥 70 / month · ⏱️ 15.11.2026):
+	```
+	pip install powerfulcases
 	```
 </details>
 <details><summary>Show 3 hidden projects...</summary>
@@ -1730,6 +1730,10 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 🔗&nbsp;<b><a href="https://ltb.curent.org">LTB Demo</a></b> ( ⭐ 6 · 💤)  - Ready-to-use LTB usage examples. <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code>
 
+🔗&nbsp;<b><a href="https://kursat6155.github.io/grid-operator-sim/">grid-operator-sim</a></b>  - Frequency, adequacy, cascade and operator models with teaching pages.. <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code>
+
+🔗&nbsp;<b><a href="https://kursatdeniz.me">power-systems-notebooks</a></b>  - Load flow, short circuit, dispatch, reliability and N-1.. <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code>
+
 <details><summary><b><a href="https://www.opti-verse.org/">OptiVerse</a></b> (🥇6 ·  ⭐ 14 · 💤) - A library with innovative optimization solutions. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/volunteer.ico" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/feyntech-opt/OptiVerse) (👨‍💻 5 · 🔀 12 · ⏱️ 15.02.2025):
@@ -1744,9 +1748,9 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="http://poweragent.seas.harvard.edu/">PowerMCP</a></b> (🥇17 ·  ⭐ 260 · 📉) - Collection of MCP servers for power system software. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="http://poweragent.seas.harvard.edu/">PowerMCP</a></b> (🥇19 ·  ⭐ 270 · 📈) - Collection of MCP servers for power system software. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/github.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Power-Agent/PowerMCP) (👨‍💻 20 · 🔀 77 · 📋 47 - 68% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/Power-Agent/PowerMCP) (👨‍💻 21 · 🔀 78 · 📋 35 - 57% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/Power-Agent/PowerMCP
@@ -1754,7 +1758,7 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 </details>
 <details><summary><b><a href="http://poweragent.seas.harvard.edu/">PowerWorkflow</a></b> (🥈10 ·  ⭐ 46) - Collection of agentic workflows for power system.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/python.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Power-Agent/PowerWF) (👨‍💻 4 · 🔀 9 · ⏱️ 12.11.2026):
+- [GitHub](https://github.com/Power-Agent/PowerWF) (👨‍💻 4 · 🔀 10 · ⏱️ 12.11.2026):
 
 	```
 	git clone https://github.com/Power-Agent/PowerWF
@@ -1767,14 +1771,14 @@ This curated list contains 174 open-source projects with a total of 60K stars gr
 	```
 	git clone https://github.com/open-energy-transition/pypsa-mcp
 	```
-- [PyPi](https://pypi.org/project/pypsamcp/) (📥 100 / month · ⏱️ 20.03.2026):
+- [PyPi](https://pypi.org/project/pypsamcp/) (📥 110 / month · ⏱️ 20.03.2026):
 	```
 	pip install pypsamcp
 	```
 </details>
-<details><summary><b><a href="http://poweragent.seas.harvard.edu/">PowerFM</a></b> (🥉8 ·  ⭐ 60) - Foundation models in the power and energy domain. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="http://poweragent.seas.harvard.edu/">PowerFM</a></b> (🥉8 ·  ⭐ 61) - Foundation models in the power and energy domain. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://github.com/ps-wiki/best-of-ps/blob/main/config/icons/university.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Power-Agent/PowerFM) (👨‍💻 2 · 🔀 10 · ⏱️ 24.10.2026):
+- [GitHub](https://github.com/Power-Agent/PowerFM) (👨‍💻 2 · 🔀 11 · ⏱️ 24.10.2026):
 
 	```
 	git clone https://github.com/Power-Agent/PowerFM
